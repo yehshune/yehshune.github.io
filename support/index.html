@@ -24,10 +24,17 @@
 <nav class="nav" aria-label="主要導覽" id="site-nav">
   <div class="wrap">
     <a class="brand" id="nav-brand" href="../">
-      <svg class="brand-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M10.4 2h3.2l.6 2.3a7.8 7.8 0 0 1 1.9.8l2-1.3 2.3 2.3-1.3 2a7.8 7.8 0 0 1 .8 1.9L22 10.4v3.2l-2.3.6a7.8 7.8 0 0 1-.8 1.9l1.3 2-2.3 2.3-2-1.3a7.8 7.8 0 0 1-1.9.8l-.6 2.3h-3.2l-.6-2.3a7.8 7.8 0 0 1-1.9-.8l-2 1.3-2.3-2.3 1.3-2a7.8 7.8 0 0 1-.8-1.9L2 13.6v-3.2l2.3-.6a7.8 7.8 0 0 1 .8-1.9l-1.3-2 2.3-2.3 2 1.3a7.8 7.8 0 0 1 1.9-.8L10.4 2ZM12 8.2a3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 0-7.6Z"/>
+      <svg class="brand-mark" viewBox="0 0 512 512" fill="none" aria-hidden="true">
+        <defs>
+          <mask id="support-nav-gear-mask">
+            <rect width="512" height="512" fill="white"/>
+            <path d="M 128 256 A 128 128 0 1 1 194 368 L 194 490 L 128 490 Z" fill="black"/>
+            <circle cx="256" cy="256" r="62" fill="white"/>
+          </mask>
+        </defs>
+        <path mask="url(#support-nav-gear-mask)" fill="currentColor" d="M 195.07 36.29 A 228.0 228.0 0 0 1 316.93 36.29 L 322.09 69.36 A 198.0 198.0 0 0 1 341.24 77.29 L 368.27 57.56 A 228.0 228.0 0 0 1 454.44 143.73 L 434.71 170.76 A 198.0 198.0 0 0 1 442.64 189.91 L 475.71 195.07 A 228.0 228.0 0 0 1 475.71 316.93 L 442.64 322.09 A 198.0 198.0 0 0 1 434.71 341.24 L 454.44 368.27 A 228.0 228.0 0 0 1 368.27 454.44 L 341.24 434.71 A 198.0 198.0 0 0 1 322.09 442.64 L 316.93 475.71 A 228.0 228.0 0 0 1 195.07 475.71 L 189.91 442.64 A 198.0 198.0 0 0 1 170.76 434.71 L 143.73 454.44 A 228.0 228.0 0 0 1 57.56 368.27 L 77.29 341.24 A 198.0 198.0 0 0 1 69.36 322.09 L 36.29 316.93 A 228.0 228.0 0 0 1 36.29 195.07 L 69.36 189.91 A 198.0 198.0 0 0 1 77.29 170.76 L 57.56 143.73 A 228.0 228.0 0 0 1 143.73 57.56 L 170.76 77.29 A 198.0 198.0 0 0 1 189.91 69.36 Z"/>
       </svg>
-      <span>yehshune</span><span class="sub">// shu</span>
+      <span>yehshune</span><span class="sub">/ shu</span>
     </a>
     <ul>
       <li><a class="link" id="nav-works" href="../#works">作品</a></li>
@@ -36,8 +43,8 @@
       <li class="hide-xs"><a class="link" href="https://github.com/yehshune" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
     </ul>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="切換為淺色模式">
-      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
-      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
     </button>
   </div>
 </nav>
@@ -49,7 +56,7 @@
     <div class="support-grid">
       <section class="support-info">
         <div class="support-header">
-          <span class="meta-code" id="kicker">OPEN-SOURCE SUPPORT</span>
+          <span class="meta-code" id="kicker">開源維護支持</span>
           <div class="tab-strip" role="group" aria-label="語言切換" data-lang-strip>
             <button type="button" class="tab-btn" data-tab="zh" data-lang="zh" aria-pressed="true">繁體中文</button>
             <button type="button" class="tab-btn" data-tab="zh-cn" data-lang="zh-cn" aria-pressed="false">简体中文</button>
@@ -64,12 +71,13 @@
 
         <div class="actions">
           <a class="btn" id="btn-star" href="https://github.com/yehshune/PoeXD-Extension" target="_blank" rel="noopener noreferrer">到 GitHub 點顆星 ↗</a>
-          <a class="btn ghost" id="btn-issue" href="https://github.com/yehshune/PoeXD-Extension/issues" target="_blank" rel="noopener noreferrer">回報問題或建議 ↗</a>
+          <a class="text-link" id="btn-discord" href="https://discord.gg/pSVjxmnBP7" target="_blank" rel="noopener noreferrer">Discord 社群 ↗</a>
+          <a class="text-link" id="btn-issue" href="https://github.com/yehshune/PoeXD-Extension/issues" target="_blank" rel="noopener noreferrer">回報問題或建議 ↗</a>
         </div>
       </section>
 
       <section class="support-console" aria-labelledby="console-heading">
-        <span class="meta-code" id="console-kicker">SPONSOR CHANNELS</span>
+        <span class="meta-code" id="console-kicker">贊助管道</span>
         <h2 id="console-heading">選擇贊助方式</h2>
         <ul class="channels" id="channels"></ul>
         <p class="qr-hint" id="qr-hint">或使用 App 掃描 QR Code（點擊圖片可放大，手機可長按儲存後從相簿掃描）</p>
@@ -86,11 +94,10 @@
   </div>
 </footer>
 
-<!-- Ko-fi 咖啡杯圖示（白色杯子＋愛心），供按鈕使用 -->
 <template id="icon-kofi">
   <svg viewBox="0 0 32 32" aria-hidden="true">
     <path fill="#fff" d="M4 9.5c0-.83.67-1.5 1.5-1.5h17c.83 0 1.5.67 1.5 1.5V11h1.5a4.5 4.5 0 0 1 0 9H23.6A8.5 8.5 0 0 1 15.5 26h-3A8.5 8.5 0 0 1 4 17.5v-8Zm20 4v4h1.5a2 2 0 0 0 0-4H24Z"/>
-    <path fill="#bf302f" d="M14 22.2c-.2 0-.4-.07-.55-.2-2.9-2.43-4.45-3.9-4.45-5.75 0-1.38 1.07-2.45 2.4-2.45.92 0 1.9.53 2.6 1.4.7-.87 1.68-1.4 2.6-1.4 1.33 0 2.4 1.07 2.4 2.45 0 1.85-1.55 3.32-4.45 5.75-.15.13-.35.2-.55.2Z"/>
+    <path fill="#b83332" d="M14 22.2c-.2 0-.4-.07-.55-.2-2.9-2.43-4.45-3.9-4.45-5.75 0-1.38 1.07-2.45 2.4-2.45.92 0 1.9.53 2.6 1.4.7-.87 1.68-1.4 2.6-1.4 1.33 0 2.4 1.07 2.4 2.45 0 1.85-1.55 3.32-4.45 5.75-.15.13-.35.2-.55.2Z"/>
   </svg>
 </template>
 
@@ -115,17 +122,18 @@
       nav: { works: '作品', guide: '教學', support: '贊助' },
       crumbHome: '首頁',
       crumbCur: '贊助支持',
-      kicker: 'OPEN-SOURCE SUPPORT',
+      kicker: '開源維護支持',
       title: '支持開發',
       desc: '我的專案（例如 PoeXD Extension）都免費且開源。如果它們幫你省下在《流亡黯道》市集查詞與切換分頁的時間，歡迎透過頁內贊助管道支持後續維護。',
       points: [
-        { code: '01 / MIT LICENSE', title: '永久免費與開源', desc: '不會將現有核心功能鎖進付費牆，原始碼全部公開於 GitHub 供自由檢查與使用。' },
-        { code: '02 / NO TELEMETRY', title: '零廣告、零追蹤', desc: '擴充套件不植入廣告、不設自有伺服器，所有書籤與設定都保存在本機瀏覽器。' },
-        { code: '03 / MAINTENANCE', title: '賽季詞綴與相容性維護', desc: '您的支持將直接用來維持 PoE 1／PoE 2 改版後的詞綴庫校對與長期除錯時間。' }
+        { code: '01 · MIT 授權', title: '永久免費與開源', desc: '不會將核心功能鎖進付費牆，原始碼全數公開於 GitHub 供自由檢查與使用。' },
+        { code: '02 · 本機優先', title: '零廣告、零追蹤', desc: '擴充套件不植入廣告、不設用戶帳號後端，所有書籤、PoB 與設定都保存在本機瀏覽器。' },
+        { code: '03 · 持續維護', title: '賽季詞綴與相容性更新', desc: '你的支持將直接用來維持 PoE 1／PoE 2 改版後的詞綴資料校對、資料更新端點與長期除錯時間。' }
       ],
       starBtn: '到 GitHub 點顆星 ↗',
+      discordBtn: 'Discord 社群 ↗',
       issueBtn: '回報問題或建議 ↗',
-      consoleKicker: 'SPONSOR CHANNELS',
+      consoleKicker: '贊助管道',
       consoleHeading: '選擇贊助方式',
       cta: (name) => `前往 ${name} 贊助 ↗`,
       qrHint: '或使用 App 掃描 QR Code（點擊圖片可放大，手機可長按儲存後從相簿掃描）',
@@ -144,17 +152,18 @@
       nav: { works: '作品', guide: '教程', support: '赞助' },
       crumbHome: '首页',
       crumbCur: '赞助支持',
-      kicker: 'OPEN-SOURCE SUPPORT',
+      kicker: '开源维护支持',
       title: '支持开发',
       desc: '我的项目（例如 PoeXD Extension）都免费且开源。如果它们帮你省下在《流放之路》网页市集查词缀和切换标签页的时间，欢迎通过本页赞助渠道支持后续维护。',
       points: [
-        { code: '01 / MIT LICENSE', title: '永久免费与开源', desc: '不会将现有核心功能锁进付费墙，源码全部公开在 GitHub 供自由审查与使用。' },
-        { code: '02 / NO TELEMETRY', title: '零广告、零追踪', desc: '插件不植入广告、不设自有服务器，所有书签与设置都保存在你的浏览器本地。' },
-        { code: '03 / MAINTENANCE', title: '赛季词缀与兼容性维护', desc: '你的支持将直接用于维持 PoE 1／PoE 2 赛季更新后的词缀库校对与长期问题修复。' }
+        { code: '01 · MIT 协议', title: '永久免费与开源', desc: '不会将核心功能锁进付费墙，源码全部公开在 GitHub 供自由审查与使用。' },
+        { code: '02 · 本地优先', title: '零广告、零追踪', desc: '插件不植入广告、不设用户账号后端，所有书签、PoB 与设置都保存在你的浏览器本地。' },
+        { code: '03 · 持续维护', title: '赛季词缀与兼容性更新', desc: '你的支持将直接用于维持 PoE 1／PoE 2 赛季更新后的词缀库校对、数据更新维护与长期问题修复。' }
       ],
       starBtn: '去 GitHub 点颗星 ↗',
+      discordBtn: 'Discord 社区 ↗',
       issueBtn: '反馈问题或建议 ↗',
-      consoleKicker: 'SPONSOR CHANNELS',
+      consoleKicker: '赞助渠道',
       consoleHeading: '选择赞助方式',
       cta: (name) => `前往 ${name} 赞助 ↗`,
       qrHint: '或使用 App 扫描二维码（点击图片可放大，手机可长按保存后从相册扫码）',
@@ -173,18 +182,19 @@
       nav: { works: 'Works', guide: 'Guide', support: 'Support' },
       crumbHome: 'Home',
       crumbCur: 'Support',
-      kicker: 'OPEN-SOURCE SUPPORT',
+      kicker: 'Open-source support',
       title: 'Support Development',
       desc: 'My projects, such as PoeXD Extension, are free and open source. If they save you time on the Path of Exile trade site, you can support ongoing maintenance via the channels on this page.',
       points: [
-        { code: '01 / MIT LICENSE', title: 'Always Free & Open Source', desc: 'Core features remain free under MIT; the full source code is public on GitHub for review.' },
-        { code: '02 / NO TELEMETRY', title: 'Zero Ads, Local-First', desc: 'No ads, no analytics, and no remote account servers. All bookmarks and presets stay in your browser.' },
-        { code: '03 / MAINTENANCE', title: 'League & Trade Updates', desc: 'Sponsorship directly supports time spent updating affix data and trade compatibility across PoE 1 & PoE 2 patches.' }
+        { code: '01 · MIT license', title: 'Always Free & Open Source', desc: 'Core features remain free under MIT; the full source code is public on GitHub for review.' },
+        { code: '02 · Local-first', title: 'Zero Ads, No Tracking', desc: 'No ads, no analytics, and no remote account servers. All bookmarks, PoB lists, and settings stay in your browser.' },
+        { code: '03 · Ongoing updates', title: 'League & Trade Compatibility', desc: 'Sponsorship directly supports time spent updating affix data, live data updates, and compatibility across PoE 1 & PoE 2 patches.' }
       ],
       starBtn: 'Star on GitHub ↗',
+      discordBtn: 'Discord ↗',
       issueBtn: 'Report an Issue ↗',
-      consoleKicker: 'SPONSOR CHANNELS',
-      consoleHeading: 'Sponsor Channels',
+      consoleKicker: 'Sponsor channels',
+      consoleHeading: 'Choose a channel',
       cta: (name) => `Support on ${name} ↗`,
       qrHint: 'Or scan a QR code on this page (click to enlarge, or save the image on mobile to scan from your photos)',
       qrTap: 'Click to enlarge',
@@ -217,6 +227,7 @@
     document.getElementById('title').textContent = t.title;
     document.getElementById('desc').textContent = t.desc;
     document.getElementById('btn-star').textContent = t.starBtn;
+    document.getElementById('btn-discord').textContent = t.discordBtn;
     document.getElementById('btn-issue').textContent = t.issueBtn;
     document.getElementById('console-kicker').textContent = t.consoleKicker;
     document.getElementById('console-heading').textContent = t.consoleHeading;
