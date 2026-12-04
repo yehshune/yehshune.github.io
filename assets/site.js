@@ -1,4 +1,4 @@
-// yehshune.github.io 共用互動：分段頁籤、實機檢視台、流程步驟切換、文件目錄與燈箱
+// yehshune.github.io 共用腳本：分段頁籤、實機工作台、截圖標註導覽、同框多圖切換、文件目錄與燈箱
 (() => {
   const prefersReduced = () =>
     window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -69,6 +69,7 @@
     if (!root) return;
     const strip = root.querySelector('.tab-strip');
     const img = root.querySelector('[data-wb-img]');
+    const shotBtn = root.querySelector('[data-wb-shot-btn]');
     const kicker = root.querySelector('[data-wb-kicker]');
     const title = root.querySelector('[data-wb-title]');
     const desc = root.querySelector('[data-wb-desc]');
@@ -92,6 +93,11 @@
       if (title) title.textContent = tText;
       if (desc) desc.textContent = dText;
       if (link) link.href = href;
+      if (shotBtn && src) {
+        shotBtn.dataset.lightboxSrc = src;
+        shotBtn.dataset.lightboxAlt = alt;
+        shotBtn.dataset.lightboxCaption = `${kText} — ${tText}`;
+      }
       if (meta) {
         meta.replaceChildren(...mList.map((item) => {
           const li = document.createElement('li');
@@ -109,32 +115,7 @@
     });
   }
 
-  /* 3. 首頁三步驟交易流程檢視（直接點擊切換，不劫持捲動） */
-  function initWorkflowSteps() {
-    const root = document.querySelector('[data-workflow]');
-    if (!root) return;
-    const buttons = [...root.querySelectorAll('.w-step')];
-    const img = root.querySelector('[data-wf-img]');
-    const caption = root.querySelector('[data-wf-caption]');
-    const link = root.querySelector('[data-wf-link]');
-    if (!buttons.length || !img) return;
-
-    const applyStep = (btn, immediate) => {
-      buttons.forEach((b) => b.setAttribute('aria-selected', String(b === btn)));
-      if (caption && btn.dataset.caption) caption.textContent = btn.dataset.caption;
-      if (link && btn.dataset.href) link.href = btn.dataset.href;
-      swapImage(img, btn.dataset.src, btn.dataset.alt || '', immediate);
-    };
-
-    buttons.forEach((btn) => {
-      btn.addEventListener('click', () => applyStep(btn, false));
-    });
-
-    const initial = buttons.find((b) => b.getAttribute('aria-selected') === 'true') || buttons[0];
-    if (initial) applyStep(initial, true);
-  }
-
-  /* 4. 教學頁側邊目錄高亮與閱讀進度條 */
+  /* 3. 教學頁側邊目錄高亮與閱讀進度條 */
   function initGuideToc() {
     const tocLinks = [...document.querySelectorAll('.toc a[href^="#"]')];
     const progressBar = document.getElementById('toc-progress-bar');
@@ -171,7 +152,7 @@
     }
   }
 
-  /* 5. 教學頁安裝分頁切換 */
+  /* 4. 教學頁安裝分頁切換 */
   function initInstallTabs() {
     const box = document.querySelector('[data-install-tabs]');
     if (!box) return;
@@ -187,7 +168,85 @@
     });
   }
 
-  /* 6. 共用燈箱（截圖與 QR Code 點擊放大） */
+  /* 5. 實機截圖熱點框選導覽 ([data-tour]) */
+  function initShotTours() {
+    document.querySelectorAll('[data-tour]').forEach((root) => {
+      const overlay = root.querySelector('.tour-overlay');
+      const box = root.querySelector('.tour-box');
+      const items = [...root.querySelectorAll('.tour-item')];
+      const resetBtn = root.querySelector('[data-tour-reset]');
+      if (!overlay || !box || !items.length) return;
+
+      let activeIdx = -1;
+
+      const pins = items.map((item, idx) => {
+        const num = item.dataset.num || `0${idx + 1}`;
+        const [x, y, w, h] = (item.dataset.rect || '0,0,0,0').split(',').map(Number);
+        const pin = document.createElement('button');
+        pin.type = 'button';
+        pin.className = 'tour-pin';
+        pin.textContent = num;
+        pin.setAttribute('aria-pressed', 'false');
+        pin.setAttribute('aria-label', `${num} ${item.dataset.label || ''}`);
+        pin.style.left = `${x + w * 0.5}%`;
+        pin.style.top = `${Math.max(4, y)}%`;
+        pin.addEventListener('click', () => select(activeIdx === idx ? -1 : idx));
+        overlay.append(pin);
+        return { pin, rect: { x, y, w, h } };
+      });
+
+      const select = (idx) => {
+        activeIdx = idx;
+        items.forEach((item, i) => item.setAttribute('aria-pressed', String(i === idx)));
+        pins.forEach(({ pin }, i) => pin.setAttribute('aria-pressed', String(i === idx)));
+        if (resetBtn) resetBtn.hidden = idx < 0;
+
+        if (idx < 0) {
+          box.hidden = true;
+          return;
+        }
+        const { x, y, w, h } = pins[idx].rect;
+        box.style.left = `${x}%`;
+        box.style.top = `${y}%`;
+        box.style.width = `${w}%`;
+        box.style.height = `${h}%`;
+        box.hidden = false;
+      };
+
+      items.forEach((item, idx) => {
+        item.addEventListener('click', () => select(activeIdx === idx ? -1 : idx));
+      });
+      resetBtn?.addEventListener('click', () => select(-1));
+    });
+  }
+
+  /* 6. 同框多圖切換器 ([data-view-switcher]) */
+  function initViewSwitchers() {
+    document.querySelectorAll('[data-view-switcher]').forEach((root) => {
+      const strip = root.querySelector('.tab-strip');
+      const img = root.querySelector('[data-vs-img]');
+      const shotBtn = root.querySelector('[data-vs-shot-btn]');
+      const cap = root.querySelector('[data-vs-cap]');
+      if (!strip || !img) return;
+
+      let initialized = false;
+      initTabStrip(strip, (btn) => {
+        const src = btn.dataset.src;
+        const alt = btn.dataset.alt || '';
+        const caption = btn.dataset.caption || '';
+        if (cap) cap.textContent = caption;
+        if (shotBtn && src) {
+          shotBtn.dataset.lightboxSrc = src;
+          shotBtn.dataset.lightboxAlt = alt;
+          shotBtn.dataset.lightboxCaption = caption;
+        }
+        swapImage(img, src, alt, !initialized);
+        initialized = true;
+      });
+    });
+  }
+
+  /* 7. 共用燈箱（截圖與 QR Code 點擊放大） */
   function initLightbox() {
     const lbText = () => (isZhHans()
       ? { native: '原尺寸 1:1', fit: '适应窗口', close: '关闭 (Esc)' }
@@ -286,9 +345,10 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     initWorkbench();
-    initWorkflowSteps();
     initGuideToc();
     initInstallTabs();
+    initShotTours();
+    initViewSwitchers();
     initLightbox();
   });
 })();

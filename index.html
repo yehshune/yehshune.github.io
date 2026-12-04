@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>yehshune — shu 的個人頁面與 PoeXD 玩家工具</title>
-<meta name="description" content="shu（yehshune）的個人主頁與開源專案：專為《流亡黯道》PoE 1／PoE 2 打造的 PoeXD Extension v1.15.0 官方交易市集輔助工具，涵蓋寬螢幕雙欄、找相似估價與 Pareto 成本分析、線上搜尋主控台、詞綴標籤與 T 階、PoB 購物清單與市集漢化。">
+<title>yehshune — shu 的個人頁面與開源專案</title>
+<meta name="description" content="shu（yehshune）的個人主頁與開源專案：開發玩家工具與社群網頁應用，目前主力維護《流亡黯道》PoE 1／PoE 2 官方交易市集輔助套件 PoeXD Extension。">
 <link rel="canonical" href="https://yehshune.github.io/">
 <link rel="alternate" hreflang="zh-Hant-TW" href="https://yehshune.github.io/">
 <link rel="alternate" hreflang="zh-Hans-CN" href="https://yehshune.github.io/zh-cn/">
@@ -14,14 +14,17 @@
 <meta property="og:url" content="https://yehshune.github.io/">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:locale:alternate" content="zh_CN">
-<meta property="og:title" content="yehshune — shu 的個人頁面與 PoeXD 玩家工具">
-<meta property="og:description" content="把《流亡黯道》官方交易市集的重複操作，整理成順手的側邊工作台">
+<meta property="og:title" content="yehshune — shu 的個人頁面與開源專案">
+<meta property="og:description" content="業餘時間開發玩家工具與社群網頁應用，收錄 PoeXD Extension 與其他個人專案。">
 <meta property="og:image" content="https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="yehshune — shu 的個人頁面與 PoeXD 玩家工具">
-<meta name="twitter:description" content="把《流亡黯道》官方交易市集的重複操作，整理成順手的側邊工作台">
+<meta name="twitter:title" content="yehshune — shu 的個人頁面與開源專案">
+<meta name="twitter:description" content="業餘時間開發玩家工具與社群網頁應用，收錄 PoeXD Extension 與其他個人專案。">
 <meta name="twitter:image" content="https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png">
-<link rel="icon" href="assets/poexd/logo-300x300.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Serif+TC:wght@500;600&display=swap">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/theme.js"></script>
 <script type="application/ld+json">
@@ -63,21 +66,16 @@
 <nav class="nav" aria-label="主要導覽">
   <div class="wrap">
     <a class="brand" href="./">
-      <svg class="brand-mark" viewBox="0 0 512 512" fill="none" aria-hidden="true">
-        <defs>
-          <mask id="nav-gear-mask">
-            <rect width="512" height="512" fill="white"/>
-            <path d="M 128 256 A 128 128 0 1 1 194 368 L 194 490 L 128 490 Z" fill="black"/>
-            <circle cx="256" cy="256" r="62" fill="white"/>
-          </mask>
-        </defs>
-        <path mask="url(#nav-gear-mask)" fill="currentColor" d="M 195.07 36.29 A 228.0 228.0 0 0 1 316.93 36.29 L 322.09 69.36 A 198.0 198.0 0 0 1 341.24 77.29 L 368.27 57.56 A 228.0 228.0 0 0 1 454.44 143.73 L 434.71 170.76 A 198.0 198.0 0 0 1 442.64 189.91 L 475.71 195.07 A 228.0 228.0 0 0 1 475.71 316.93 L 442.64 322.09 A 198.0 198.0 0 0 1 434.71 341.24 L 454.44 368.27 A 228.0 228.0 0 0 1 368.27 454.44 L 341.24 434.71 A 198.0 198.0 0 0 1 322.09 442.64 L 316.93 475.71 A 228.0 228.0 0 0 1 195.07 475.71 L 189.91 442.64 A 198.0 198.0 0 0 1 170.76 434.71 L 143.73 454.44 A 228.0 228.0 0 0 1 57.56 368.27 L 77.29 341.24 A 198.0 198.0 0 0 1 69.36 322.09 L 36.29 316.93 A 228.0 228.0 0 0 1 36.29 195.07 L 69.36 189.91 A 198.0 198.0 0 0 1 77.29 170.76 L 57.56 143.73 A 228.0 228.0 0 0 1 143.73 57.56 L 170.76 77.29 A 198.0 198.0 0 0 1 189.91 69.36 Z"/>
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="29" height="29" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/>
+        <path d="M2 9V2H9M30 23V30H23" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M9.5 8.5L16 17L22.5 8.5M16 17V24.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
       </svg>
       <span>yehshune</span><span class="sub">/ shu</span>
     </a>
     <ul>
       <li><a class="link" href="#works">作品</a></li>
-      <li><a class="link" href="poexd/">教學</a></li>
+      <li><a class="link" href="poexd/">PoeXD 教學</a></li>
       <li><a class="link" href="support/">贊助</a></li>
       <li class="hide-xs"><a class="link" href="https://github.com/yehshune" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
     </ul>
@@ -89,229 +87,180 @@
   </div>
 </nav>
 
-<header class="hero-stage">
+<header class="profile-hero">
   <div class="wrap hero-enter">
-    <div class="hero-kicker">
-      <span class="meta-code">PoeXD Extension v1.15.0</span>
-      <span class="sep" aria-hidden="true">·</span>
-      <span class="meta-code">Path of Exile 1 &amp; 2 官方交易市集輔助套件</span>
-    </div>
-
-    <h1>把《流亡黯道》交易裡的重複步驟，<br>收進官方市集旁的側邊工作台</h1>
-
-    <div class="hero-subrow">
-      <p class="lead">直接附著於 <span class="nowrap">PoE 1／PoE 2</span> 官方交易網站，整合寬螢幕雙欄、找相似估價與加工成本試算、多連線即時搜尋主控台、詞綴標籤 T 階、PoB 採購清單與國際服繁簡漢化。</p>
-      <div class="actions">
-        <a class="btn primary" href="poexd/">查看使用教學 →</a>
-        <a class="btn" href="https://chromewebstore.google.com/detail/fbbkaeekjalfecgjfcephaiopffeobjg" target="_blank" rel="noopener noreferrer">Chrome 商店安裝 ↗</a>
-        <a class="text-link" href="https://github.com/yehshune/PoeXD-Extension" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    <div class="profile-hero-grid">
+      <div>
+        <div class="profile-kicker">
+          <span class="meta-code">yehshune</span>
+          <span class="sep" aria-hidden="true">·</span>
+          <span class="meta-code">shu 的個人頁面</span>
+        </div>
+        <h1>開發順手的玩家工具與開源專案</h1>
+        <p class="profile-lead">業餘時間開發玩家工具與社群網頁應用，目前主力維護《流亡黯道》官方市集輔助套件 PoeXD Extension。</p>
       </div>
-    </div>
-
-    <div class="workbench" data-workbench>
-      <div class="workbench-bar">
-        <div class="tab-strip" role="tablist" aria-label="PoeXD v1.15.0 實機功能預覽">
-          <button
-            type="button"
-            class="tab-btn"
-            role="tab"
-            aria-selected="true"
-            data-tab="twocol"
-            data-src="assets/poexd/two-column-overview.webp"
-            data-alt="PoeXD v1.15.0 寬螢幕雙欄版面：左側為 PoB 購物清單側邊欄，中間固定官方篩選欄與只看已填屬性列，右側顯示兩欄結果與詞綴高亮及數值範圍"
-            data-status="PoE 1 &amp; PoE 2 · 雙欄工作台"
-            data-kicker="01 · 寬螢幕雙欄與側邊欄"
-            data-title="篩選與結果並排，不必來回捲動"
-            data-desc="寬螢幕下將官方篩選欄固定在側邊，支援拖曳調整寬度、一鍵收合與自動隱藏官網頂部標頭；側邊欄同步維持 PoB、書籤或結果看板。"
-            data-meta="官方市集直角風格，支援 12 款內建與自訂配色|篩選欄頂端可切換「只看已填屬性」精簡檢視|支援詞綴自訂高亮、常駐階級範圍與匯率折算"
-            data-href="poexd/#two-column">
-            <span class="idx">01</span>雙欄工作台
-          </button>
-          <button
-            type="button"
-            class="tab-btn"
-            role="tab"
-            aria-selected="false"
-            data-tab="similar"
-            data-src="assets/poexd/similar-search-pareto.webp"
-            data-alt="PoeXD 找相似結果視圖：呈現落地總成本與相似度 Pareto 前緣散佈圖，以及右側直接可用與升級百分比標章"
-            data-status="找相似 · Pareto 成本前緣"
-            data-kicker="02 · 找相似與加工成本試算"
-            data-title="依稀裝詞綴比價並找出性價比拐點"
-            data-desc="點擊任一稀有裝備上的「相似」即可拆解詞綴門檻與偽屬性，自動彙整同級與可加工商品，並以 Pareto 散佈圖標出最划算的落地總成本。"
-            data-meta="支援同級／升級目標與 70%–100% 容忍度微調|整合 PoE 1 工藝台、豐收轉抗與觸媒加工成本估算|點擊圖上拐點直接捲動定位對應商品卡片"
-            data-href="poexd/#similar-search">
-            <span class="idx">02</span>找相似估價
-          </button>
-          <button
-            type="button"
-            class="tab-btn"
-            role="tab"
-            aria-selected="false"
-            data-tab="live"
-            data-src="assets/poexd/live-search-console.webp"
-            data-alt="PoeXD 線上搜尋主控台：左側監聽多組即時連線並顯示 API 速率與略過統計，右側集中呈現新上架商品與來源標籤"
-            data-status="線上搜尋主控台 · 即時監聽"
-            data-kicker="03 · 線上搜尋主控台"
-            data-title="單一分頁集中監聽多組 Live Search"
-            data-desc="把分散在十幾個分頁的即時搜尋收進同一主控台，依資料夾批次啟停與單連線靜音，支援斷線自動重連、重啟恢復與優先抓取最新上架商品。"
-            data-meta="即時顯示官方 API 速率上限與來不及抓取統計|支援官方音效、自訂提示音與背景桌面通知|每筆結果附帶來源標籤，點擊即可單獨篩看"
-            data-href="poexd/#live-search">
-            <span class="idx">03</span>搜尋主控台
-          </button>
-          <button
-            type="button"
-            class="tab-btn"
-            role="tab"
-            aria-selected="false"
-            data-tab="affix"
-            data-src="assets/poexd/affix-selector.webp"
-            data-alt="PoeXD 詞綴選擇器：頂端切換物品類別並同步市集，提供詞綴標籤篩選、行內彩色標籤、同組互斥群組與右側待套用清單"
-            data-status="詞綴選擇器 · 標籤與互斥"
-            data-kicker="04 · 詞綴選擇器與 T 階"
-            data-title="依類別、物等、標籤與互斥群組批次選詞"
-            data-desc="依物品基底與物等列出可出現的前後綴與詞綴來源，支援左鍵包含／右鍵排除標籤篩選與同組互斥提示，勾選後一次批次寫入官方篩選器。"
-            data-meta="展開詞綴即可直接勾選對應 T 階與物等門檻|標示同組互斥詞綴群組，避免條件互相衝突|支援單／雙手武器、副手與 PoE 2 碑牌換界石"
-            data-href="poexd/#affix">
-            <span class="idx">04</span>詞綴選擇器
-          </button>
-        </div>
-        <div class="workbench-status">
-          <span class="dot" aria-hidden="true"></span>
-          <span data-wb-status>PoE 1 &amp; PoE 2 · 雙欄工作台</span>
-        </div>
-      </div>
-
-      <div class="workbench-body">
-        <div class="workbench-viewport">
-          <img data-wb-img src="assets/poexd/two-column-overview.webp" width="1600" height="851" fetchpriority="high" alt="PoeXD v1.15.0 寬螢幕雙欄版面：左側為 PoB 購物清單側邊欄，中間固定官方篩選欄與只看已填屬性列，右側顯示兩欄結果與詞綴高亮及數值範圍">
-        </div>
-        <aside class="workbench-aside" aria-live="polite">
-          <div>
-            <span class="meta-code" data-wb-kicker>01 · 寬螢幕雙欄與側邊欄</span>
-            <h2 data-wb-title>篩選與結果並排，不必來回捲動</h2>
-            <p data-wb-desc>寬螢幕下將官方篩選欄固定在側邊，支援拖曳調整寬度、一鍵收合與自動隱藏官網頂部標頭；側邊欄同步維持 PoB、書籤或結果看板。</p>
-            <ul class="workbench-meta" data-wb-meta>
-              <li>官方市集直角風格，支援 12 款內建與自訂配色</li>
-              <li>篩選欄頂端可切換「只看已填屬性」精簡檢視</li>
-              <li>支援詞綴自訂高亮、常駐階級範圍與匯率折算</li>
-            </ul>
-          </div>
-          <a class="workbench-link" data-wb-link href="poexd/#two-column">閱讀此功能教學 →</a>
-        </aside>
+      <div class="profile-links">
+        <a class="text-link" href="https://github.com/yehshune" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="text-link" href="https://discord.gg/pSVjxmnBP7" target="_blank" rel="noopener noreferrer">Discord 社群 ↗</a>
+        <a class="text-link" href="support/">贊助支持 →</a>
       </div>
     </div>
   </div>
 </header>
 
 <main>
-  <section class="band" id="workflow">
-    <div class="wrap" data-workflow>
-      <div class="section-head">
-        <div>
-          <span class="meta-code">交易流程</span>
-          <h2>從篩選條件、現場估價到批發採購</h2>
-        </div>
-        <p class="head-side">點選左側步驟切換實機畫面，所有截圖皆取自 PoeXD v1.15.0 預設市集帳本風格。</p>
-      </div>
-
-      <div class="workflow-layout">
-        <div class="workflow-steps" role="tablist" aria-label="交易流程步驟">
-          <button
-            type="button"
-            class="w-step"
-            role="tab"
-            aria-selected="true"
-            data-src="assets/poexd/result-card-enhanced.webp"
-            data-alt="強化後的搜尋結果卡片：左側顯示釘選、找相似、PoB 複製與 PoEDB 按鈕，詞綴具高亮色條、常駐階級數值範圍、懸停橫向對齊指引與 +和 / -不 快篩"
-            data-caption="結果強化 · 階級範圍、自訂高亮、快篩與匯率折算"
-            data-href="poexd/#results">
-            <span class="meta-code">01 · 判讀與快篩</span>
-            <h3>結果卡片直接標出階級範圍、高亮與快篩</h3>
-            <p>滑過卡片左側即可釘選、找相似、複製英文 PoB 或開 PoEDB；詞綴列支援自訂高亮樣式、常駐階級數值範圍、橫向對齊線與 +和／-不 快篩。</p>
-          </button>
-
-          <button
-            type="button"
-            class="w-step"
-            role="tab"
-            aria-selected="false"
-            data-src="assets/poexd/similar-search-craft.webp"
-            data-alt="找相似的可加工檢視頁籤：自動篩出空前綴或工藝前綴的未汙染裝備，並於卡片標示相似百分比與工藝標籤"
-            data-caption="找相似 · 可加工探測與 PoE 1 工藝／轉抗落地成本"
-            data-href="poexd/#similar-search">
-            <span class="meta-code">02 · 找相似與加工</span>
-            <h3>不只找現成同級裝，連可加工胚子一起算</h3>
-            <p>找相似除了比對現成裝備，還會探測留有空前／後綴或可洗工藝的未汙染基底，估算工藝台、豐收轉抗與觸媒費用，以落地總成本排序。</p>
-          </button>
-
-          <button
-            type="button"
-            class="w-step"
-            role="tab"
-            aria-selected="false"
-            data-src="assets/poexd/localization.webp"
-            data-alt="國際服市集漢化與雙語詞綴：官方篩選器與結果卡片皆以台服繁體中文顯示，並可在每條詞綴下方附註淡色英文原文"
-            data-caption="市集漢化 · 繁／簡中文與可選中英雙語並列"
-            data-href="poexd/#translation">
-            <span class="meta-code">03 · 漢化與雙語</span>
-            <h3>國際服原地繁簡漢化，可選雙語對照</h3>
-            <p>僅轉換畫面顯示、不改動實際送出的查詢條件；支援台服繁中與國服簡中用語，並可獨立開啟篩選下拉選單與結果詞綴的中英並列。</p>
-          </button>
-        </div>
-
-        <div class="workflow-stage">
-          <div class="workflow-frame">
-            <img data-wf-img src="assets/poexd/result-card-enhanced.webp" width="1124" height="540" alt="強化後的搜尋結果卡片：左側顯示釘選、找相似、PoB 複製與 PoEDB 按鈕，詞綴具高亮色條、常駐階級數值範圍、懸停橫向對齊指引與 +和 / -不 快篩">
-          </div>
-          <div class="workflow-caption">
-            <span data-wf-caption>結果強化 · 階級範圍、自訂高亮、快篩與匯率折算</span>
-            <a data-wf-link href="poexd/#results">查看詳細說明 →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="band" id="works">
     <div class="wrap">
-      <div class="section-head">
+      <div class="featured-head">
         <div>
-          <span class="meta-code">開源專案</span>
-          <h2>PoeXD Extension v1.15.0</h2>
+          <span class="meta-code">主力代表作 · v1.15.0</span>
+          <div class="featured-title-row">
+            <div class="featured-logo" aria-hidden="true">
+              <svg viewBox="0 0 512 512" fill="none">
+                <defs>
+                  <mask id="poexd-featured-mask">
+                    <rect width="512" height="512" fill="white"/>
+                    <path d="M 128 256 A 128 128 0 1 1 194 368 L 194 490 L 128 490 Z" fill="black"/>
+                    <circle cx="256" cy="256" r="62" fill="white"/>
+                  </mask>
+                </defs>
+                <path mask="url(#poexd-featured-mask)" fill="currentColor" d="M 195.07 36.29 A 228.0 228.0 0 0 1 316.93 36.29 L 322.09 69.36 A 198.0 198.0 0 0 1 341.24 77.29 L 368.27 57.56 A 228.0 228.0 0 0 1 454.44 143.73 L 434.71 170.76 A 198.0 198.0 0 0 1 442.64 189.91 L 475.71 195.07 A 228.0 228.0 0 0 1 475.71 316.93 L 442.64 322.09 A 198.0 198.0 0 0 1 434.71 341.24 L 454.44 368.27 A 228.0 228.0 0 0 1 368.27 454.44 L 341.24 434.71 A 198.0 198.0 0 0 1 322.09 442.64 L 316.93 475.71 A 228.0 228.0 0 0 1 195.07 475.71 L 189.91 442.64 A 198.0 198.0 0 0 1 170.76 434.71 L 143.73 454.44 A 228.0 228.0 0 0 1 57.56 368.27 L 77.29 341.24 A 198.0 198.0 0 0 1 69.36 322.09 L 36.29 316.93 A 228.0 228.0 0 0 1 36.29 195.07 L 69.36 189.91 A 198.0 198.0 0 0 1 77.29 170.76 L 57.56 143.73 A 228.0 228.0 0 0 1 143.73 57.56 L 170.76 77.29 A 198.0 198.0 0 0 1 189.91 69.36 Z"/>
+              </svg>
+            </div>
+            <h2>PoeXD Extension</h2>
+          </div>
+          <p class="featured-sub">直接附著於 <span class="nowrap">PoE 1／PoE 2</span> 官方交易市集的直角側邊工作台，整合寬螢幕雙欄、找相似估價與 Pareto 成本分析、線上搜尋主控台、詞綴標籤 T 階、PoB 採購清單與國際服繁簡漢化。</p>
         </div>
-        <p class="head-side">上架於 Chrome Web Store 與 Microsoft Edge 附加元件，每個側邊欄與頁面增強模組皆可獨立開關。</p>
+        <div class="actions">
+          <a class="btn primary" href="poexd/">查看使用教學 →</a>
+          <a class="btn" href="https://chromewebstore.google.com/detail/fbbkaeekjalfecgjfcephaiopffeobjg" target="_blank" rel="noopener noreferrer">Chrome 商店安裝 ↗</a>
+        </div>
       </div>
 
-      <div class="dossier">
-        <div>
-          <h3 class="dossier-title">模組化側邊工作台與即時遊戲資料更新</h3>
-          <p class="dossier-lead">所有介面統一採用與官方市集協調的直角外觀，提供 12 款內建配色與 4 核心色自訂；遊戲改版時可透過「遊戲資料更新」自動覆蓋詞綴與 T 階資料，不必等待商店審核。</p>
+      <div class="workbench ledger-frame" data-workbench>
+        <div class="workbench-bar">
+          <div class="tab-strip" role="tablist" aria-label="PoeXD v1.15.0 實機功能預覽">
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="true"
+              data-tab="twocol"
+              data-src="assets/poexd/two-column-overview.webp"
+              data-alt="PoeXD v1.15.0 寬螢幕雙欄版面：左側為 PoB 購物清單側邊欄，中間固定官方篩選欄與只看已填屬性列，右側顯示兩欄結果與詞綴高亮及數值範圍"
+              data-status="PoE 1 &amp; PoE 2 · 雙欄工作台"
+              data-kicker="01 · 寬螢幕雙欄與側邊欄"
+              data-title="篩選與結果並排，不必來回捲動"
+              data-desc="寬螢幕下將官方篩選欄固定在側邊，支援拖曳調整寬度、一鍵收合與自動隱藏官網頂部標頭；側邊欄同步維持 PoB、書籤或結果看板。"
+              data-meta="官方市集直角風格，支援 12 款內建與自訂配色|篩選欄頂端可切換「只看已填屬性」精簡檢視|支援詞綴自訂高亮、常駐階級範圍與匯率折算"
+              data-href="poexd/#two-column">
+              <span class="idx">01</span>雙欄工作台
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-tab="similar"
+              data-src="assets/poexd/similar-search-pareto.webp"
+              data-alt="PoeXD 找相似結果視圖：呈現落地總成本與相似度 Pareto 前緣散佈圖，以及右側直接可用與升級百分比標章"
+              data-status="找相似 · Pareto 成本前緣"
+              data-kicker="02 · 找相似與加工成本試算"
+              data-title="依稀裝詞綴比價並找出性價比拐點"
+              data-desc="點擊任一稀有裝備上的「相似」即可拆解詞綴門檻與偽屬性，自動彙整同級與可加工商品，並以 Pareto 散佈圖標出最划算的落地總成本。"
+              data-meta="支援同級／升級目標與 70%–100% 容忍度微調|整合 PoE 1 工藝台、豐收轉抗與觸媒加工成本估算|點擊圖上拐點直接捲動定位對應商品卡片"
+              data-href="poexd/#similar-search">
+              <span class="idx">02</span>找相似估價
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-tab="live"
+              data-src="assets/poexd/live-search-console.webp"
+              data-alt="PoeXD 線上搜尋主控台：左側監聽多組即時連線並顯示 API 速率與略過統計，右側集中呈現新上架商品與來源標籤"
+              data-status="線上搜尋主控台 · 多連線監聽"
+              data-kicker="03 · 線上搜尋主控台"
+              data-title="單一分頁集中監聽多組 Live Search"
+              data-desc="把分散在十幾個分頁的即時搜尋收進同一主控台，依資料夾批次啟停與單連線靜音，支援斷線自動重連、重啟恢復與優先抓取最新上架商品。"
+              data-meta="即時顯示官方 API 速率上限與來不及抓取統計|支援官方音效、自訂提示音與背景桌面通知|每筆結果附帶來源標籤，點擊即可單獨篩看"
+              data-href="poexd/#live-search">
+              <span class="idx">03</span>搜尋主控台
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-tab="affix"
+              data-src="assets/poexd/affix-selector.webp"
+              data-alt="PoeXD 詞綴選擇器：頂端切換物品類別並同步市集，提供詞綴標籤篩選、行內彩色標籤、同組互斥群組與右側待套用清單"
+              data-status="詞綴選擇器 · 標籤與互斥"
+              data-kicker="04 · 詞綴選擇器與 T 階"
+              data-title="依類別、物等、標籤與互斥群組批次選詞"
+              data-desc="依物品基底與物等列出可出現的前後綴與詞綴來源，支援左鍵包含／右鍵排除標籤篩選與同組互斥提示，勾選後一次批次寫入官方篩選器。"
+              data-meta="展開詞綴即可直接勾選對應 T 階與物等門檻|標示同組互斥詞綴群組，避免條件互相衝突|支援單／雙手武器、副手與 PoE 2 碑牌換界石"
+              data-href="poexd/#affix">
+              <span class="idx">04</span>詞綴選擇器
+            </button>
+          </div>
+          <div class="workbench-status" data-wb-status>PoE 1 &amp; PoE 2 · 雙欄工作台</div>
+        </div>
 
+        <div class="workbench-body">
+          <div class="workbench-viewport">
+            <button type="button" class="workbench-shot-btn" data-wb-shot-btn data-lightbox-src="assets/poexd/two-column-overview.webp" data-lightbox-alt="PoeXD v1.15.0 寬螢幕雙欄版面" data-lightbox-caption="01 · 寬螢幕雙欄與側邊欄 — 篩選與結果並排，不必來回捲動">
+              <img data-wb-img src="assets/poexd/two-column-overview.webp" width="1600" height="851" fetchpriority="high" alt="PoeXD v1.15.0 寬螢幕雙欄版面：左側為 PoB 購物清單側邊欄，中間固定官方篩選欄與只看已填屬性列，右側顯示兩欄結果與詞綴高亮及數值範圍">
+            </button>
+          </div>
+          <aside class="workbench-aside" aria-live="polite">
+            <div>
+              <span class="meta-code" data-wb-kicker>01 · 寬螢幕雙欄與側邊欄</span>
+              <h2 data-wb-title>篩選與結果並排，不必來回捲動</h2>
+              <p data-wb-desc>寬螢幕下將官方篩選欄固定在側邊，支援拖曳調整寬度、一鍵收合與自動隱藏官網頂部標頭；側邊欄同步維持 PoB、書籤或結果看板。</p>
+              <ul class="workbench-meta" data-wb-meta>
+                <li>官方市集直角風格，支援 12 款內建與自訂配色</li>
+                <li>篩選欄頂端可切換「只看已填屬性」精簡檢視</li>
+                <li>支援詞綴自訂高亮、常駐階級範圍與匯率折算</li>
+              </ul>
+            </div>
+            <div class="workbench-aside-foot">
+              <a class="workbench-link" data-wb-link href="poexd/#two-column">閱讀此功能教學 →</a>
+              <span class="meta-code">點擊截圖放大</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="dossier featured-dossier">
+        <div>
           <ul class="spec-list">
             <li><span class="k">支援範圍</span><span class="v"><span class="nowrap">PoE 1／PoE 2</span> 官方交易網站（國際服、台服、騰訊服），介面支援繁中、簡中與英文。</span></li>
             <li><span class="k">跨工具互通</span><span class="v">支援匯入 Path of Building 代碼與 <code>poe.ninja</code>／<code>pobb.in</code>／<code>pastebin</code> 網址，授權後可同步漢化 <code>pobb.in</code> 分享頁，並支援與 TFT Trade 雙向匯入匯出書籤。</span></li>
-            <li><span class="k">資料更新</span><span class="v">內建 <code>poexd-data</code> 遊戲詞綴與 T 階更新機制（Cloudflare Workers 主站＋GitHub Pages 備援），可隨時於設定關閉改回內建資料。</span></li>
+            <li><span class="k">資料更新</span><span class="v">內建遊戲詞綴與 T 階背景更新機制（Cloudflare Workers 主站＋GitHub Pages 備援），新賽季免等商店審核，可隨時關閉改回內建資料。</span></li>
+            <li><span class="k">隱私與授權</span><span class="v">MIT 開源免費，免註冊帳號、無追蹤分析，書籤、詞綴群組、釘選物品與 PoB 清單皆保存於本機瀏覽器。</span></li>
             <li><span class="k">程式架構</span><span class="v">WXT、Vue 3、TypeScript、Tailwind CSS，搭配 Vitest 單元測試與 Playwright E2E 驗證。</span></li>
           </ul>
 
-          <p class="stack-line"><strong>技術棧</strong>TypeScript · Vue 3 · WXT · Tailwind CSS · Vitest · Playwright</p>
-
           <div class="actions">
-            <a class="btn primary" href="poexd/">完整圖文教學 →</a>
             <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/hnnpgpcnmgjbmmhgogcljbnfoklblgmb" target="_blank" rel="noopener noreferrer">Edge 附加元件 ↗</a>
-            <a class="text-link" href="https://chromewebstore.google.com/detail/fbbkaeekjalfecgjfcephaiopffeobjg" target="_blank" rel="noopener noreferrer">Chrome 商店 ↗</a>
-            <a class="text-link" href="https://github.com/yehshune/PoeXD-Extension" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="text-link" href="https://github.com/yehshune/PoeXD-Extension" target="_blank" rel="noopener noreferrer">GitHub 原始碼 ↗</a>
+            <a class="text-link" href="https://github.com/yehshune/PoeXD-Extension/releases" target="_blank" rel="noopener noreferrer">版本紀錄 ↗</a>
           </div>
         </div>
 
         <div class="companion-grid">
           <figure class="companion-fig">
-            <img src="assets/poexd/result-board-sellers.webp" width="524" height="785" loading="lazy" alt="PoeXD 搜尋結果看板賣家檢視：找出多件可直購賣家，依倉庫分組並一鍵複製倉庫搜尋字串">
+            <button type="button" class="shot-btn" data-lightbox-src="assets/poexd/result-board-sellers.webp" data-lightbox-alt="PoeXD 搜尋結果看板賣家檢視：找出多件可直購賣家，依倉庫分組並一鍵複製倉庫搜尋字串" data-lightbox-caption="搜尋結果看板：依倉庫分組多件賣家，一鍵複製倉庫搜尋字串">
+              <img src="assets/poexd/result-board-sellers.webp" width="524" height="785" loading="lazy" alt="PoeXD 搜尋結果看板賣家檢視：找出多件可直購賣家，依倉庫分組並一鍵複製倉庫搜尋字串">
+            </button>
             <figcaption>搜尋結果看板：依倉庫分組多件賣家，一鍵複製倉庫搜尋字串</figcaption>
           </figure>
           <figure class="companion-fig">
-            <img src="assets/poexd/settings-themes.webp" width="524" height="1120" loading="lazy" alt="PoeXD 系統設定側邊欄外觀：12 款官方市集直角主題、4 組自訂色碼、JSON 分享、介面縮放與緊湊模式">
+            <button type="button" class="shot-btn" data-lightbox-src="assets/poexd/settings-themes.webp" data-lightbox-alt="PoeXD 系統設定側邊欄外觀：12 款官方市集直角主題、4 組自訂色碼、JSON 分享、介面縮放與緊湊模式" data-lightbox-caption="12 款官方市集風格主題、4 色自訂 JSON 分享與緊湊密度">
+              <img src="assets/poexd/settings-themes.webp" width="524" height="1120" loading="lazy" alt="PoeXD 系統設定側邊欄外觀：12 款官方市集直角主題、4 組自訂色碼、JSON 分享、介面縮放與緊湊模式">
+            </button>
             <figcaption>12 款官方市集風格主題、4 色自訂 JSON 分享與緊湊密度</figcaption>
           </figure>
         </div>
@@ -319,66 +268,17 @@
     </div>
   </section>
 
-  <section class="band" id="principles">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <span class="meta-code">設計原則</span>
-          <h2>開發與資料透明的堅持</h2>
-        </div>
-      </div>
-
-      <div class="principles-grid">
-        <article class="principle">
-          <span class="meta-code">01 · 本機優先</span>
-          <h3>個人資料不離瀏覽器</h3>
-          <p>免註冊帳號，無分析追蹤或自建用戶後端；書籤、詞綴群組、釘選物品、PoB 清單與設定全都留在你的瀏覽器本機（僅在開啟遊戲資料更新時向公開靜態端點抓取詞綴檔）。</p>
-        </article>
-        <article class="principle">
-          <span class="meta-code">02 · MIT 開源</span>
-          <h3>完整原始碼公開檢視</h3>
-          <p>擴充功能與資料建置程式全數以 MIT 授權公開於 GitHub，權限範圍與網路請求皆可檢驗，並設有 Discord 社群與 GitHub Issues 處理回報。</p>
-        </article>
-        <article class="principle">
-          <span class="meta-code">03 · 隨改版維護</span>
-          <h3>新賽季免等商店審核</h3>
-          <p>除隨 PoE 1／PoE 2 改版釋出新版外，遊戲詞綴與 T 階資料可透過背景資料更新即時同步，詳細變更皆紀錄於 GitHub Releases。</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <section class="band" id="about">
     <div class="wrap">
-      <div class="about-grid">
-        <div class="emblem-frame" aria-hidden="true">
-          <svg viewBox="0 0 512 512" fill="none">
-            <defs>
-              <mask id="about-gear-mask">
-                <rect width="512" height="512" fill="white"/>
-                <path d="M 128 256 A 128 128 0 1 1 194 368 L 194 490 L 128 490 Z" fill="black"/>
-                <circle cx="256" cy="256" r="62" fill="white"/>
-              </mask>
-            </defs>
-            <path mask="url(#about-gear-mask)" fill="currentColor" d="M 195.07 36.29 A 228.0 228.0 0 0 1 316.93 36.29 L 322.09 69.36 A 198.0 198.0 0 0 1 341.24 77.29 L 368.27 57.56 A 228.0 228.0 0 0 1 454.44 143.73 L 434.71 170.76 A 198.0 198.0 0 0 1 442.64 189.91 L 475.71 195.07 A 228.0 228.0 0 0 1 475.71 316.93 L 442.64 322.09 A 198.0 198.0 0 0 1 434.71 341.24 L 454.44 368.27 A 228.0 228.0 0 0 1 368.27 454.44 L 341.24 434.71 A 198.0 198.0 0 0 1 322.09 442.64 L 316.93 475.71 A 228.0 228.0 0 0 1 195.07 475.71 L 189.91 442.64 A 198.0 198.0 0 0 1 170.76 434.71 L 143.73 454.44 A 228.0 228.0 0 0 1 57.56 368.27 L 77.29 341.24 A 198.0 198.0 0 0 1 69.36 322.09 L 36.29 316.93 A 228.0 228.0 0 0 1 36.29 195.07 L 69.36 189.91 A 198.0 198.0 0 0 1 77.29 170.76 L 57.56 143.73 A 228.0 228.0 0 0 1 143.73 57.56 L 170.76 77.29 A 198.0 198.0 0 0 1 189.91 69.36 Z"/>
-          </svg>
-        </div>
-        <div class="about-copy">
-          <span class="meta-code">關於作者</span>
-          <h2>shu（yehshune）</h2>
-          <p>業餘時間開發《流亡黯道》相關瀏覽器擴充工具與資料處理腳本。這座網站收錄 PoeXD Extension 的完整圖文手冊、社群回報入口，以及開發維護贊助資訊。</p>
-        </div>
-      </div>
-
-      <div class="cta-band">
+      <div class="cta-band ledger-frame">
         <div>
-          <h3>需要回報問題、討論需求或支持維護？</h3>
-          <p>歡迎加入 Discord 社群交流、到 GitHub 開 Issue，或在贊助頁支持後續賽季更新。</p>
+          <h3>需要回報問題、討論需求或支持維護</h3>
+          <p>歡迎加入 Discord 社群交流、到 GitHub 開 Issue，或在贊助頁支持後續維護與開發。</p>
         </div>
         <div class="actions">
           <a class="btn primary" href="support/">前往贊助支持 →</a>
           <a class="btn" href="https://discord.gg/pSVjxmnBP7" target="_blank" rel="noopener noreferrer">Discord 社群 ↗</a>
-          <a class="text-link" href="https://github.com/yehshune/PoeXD-Extension/issues" target="_blank" rel="noopener noreferrer">GitHub Issues ↗</a>
+          <a class="text-link" href="https://github.com/yehshune" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
       </div>
     </div>
