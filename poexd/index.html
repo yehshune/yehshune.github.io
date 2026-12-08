@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PoeXD Extension v1.15.0 使用教學 — yehshune</title>
-<meta name="description" content="PoeXD Extension v1.15.0 完整使用教學：安裝、寬螢幕雙欄版面、找相似估價與 Pareto 成本分析、線上搜尋主控台、詞綴標籤篩選與 T 階、搜尋結果強化與看板、釘選物品、PoB 購物清單、書籤歷史、市集漢化、12 款官方市集主題與遊戲資料更新。">
+<title>PoeXD Extension v1.16.0 使用教學 — yehshune</title>
+<meta name="description" content="PoeXD Extension v1.16.0 完整使用教學：安裝、寬螢幕雙欄版面、找相似估價與 Pareto 成本分析、線上搜尋主控台、詞綴標籤篩選與 T 階、搜尋結果強化與結果區內嵌次級篩選及賣家工作帶、釘選物品、PoB 購物清單、書籤歷史、市集漢化、12 款官方市集主題與遊戲資料更新。">
 <link rel="canonical" href="https://yehshune.github.io/poexd/">
 <link rel="alternate" hreflang="zh-Hant-TW" href="https://yehshune.github.io/poexd/">
 <link rel="alternate" hreflang="zh-Hans-CN" href="https://yehshune.github.io/poexd/zh-cn/">
@@ -14,11 +14,11 @@
 <meta property="og:url" content="https://yehshune.github.io/poexd/">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:locale:alternate" content="zh_CN">
-<meta property="og:title" content="PoeXD Extension v1.15.0 使用教學">
+<meta property="og:title" content="PoeXD Extension v1.16.0 使用教學">
 <meta property="og:description" content="Path of Exile 1 &amp; 2 官方交易市集輔助擴充套件的完整使用說明">
 <meta property="og:image" content="https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PoeXD Extension v1.15.0 使用教學 — yehshune">
+<meta name="twitter:title" content="PoeXD Extension v1.16.0 使用教學 — yehshune">
 <meta name="twitter:description" content="Path of Exile 1 &amp; 2 官方交易市集輔助擴充套件的完整使用說明">
 <meta name="twitter:image" content="https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,7 +34,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "PoeXD Extension",
-      "softwareVersion": "1.15.0",
+      "softwareVersion": "1.16.0",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Chrome, Edge, Brave",
       "inLanguage": "zh-Hant-TW",
@@ -68,7 +68,7 @@
           "name": "為什麼價格換算沒有出現？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "價格資料來自 poe.ninja，只提供國際服；台服與騰訊服目前不支援價格換算。"
+            "text": "國際服匯率來自 poe.ninja，台服則透過官方通貨交易所 CDN 取得匯率（PoE 2 支援崇高／混沌／神聖三層換算）；騰訊服目前不支援價格換算。"
           }
         },
         {
@@ -120,7 +120,7 @@
 
 <header class="guide-hero">
   <div class="wrap hero-enter">
-    <p class="crumb"><a href="../">首頁</a> / <a href="../#works">作品</a> / PoeXD Extension v1.15.0</p>
+    <p class="crumb"><a href="../">首頁</a> / <a href="../#works">作品</a> / PoeXD Extension v1.16.0</p>
     <div class="guide-title-row">
       <div class="guide-logo" aria-hidden="true">
         <svg viewBox="0 0 512 512" fill="none">
@@ -138,7 +138,7 @@
     </div>
     <p class="lead">PoeXD 會在《流亡黯道》<span class="nowrap">PoE 1／PoE 2</span> 官方交易市集旁加上可收合的側邊工作台，提供寬螢幕雙欄版面、找相似估價與加工試算、集中即時搜尋、詞綴標籤與 T 階、PoB 購物清單與國際服中文漢化。</p>
     <div class="guide-specs">
-      <span>版本 v1.15.0</span>
+      <span>版本 v1.16.0</span>
       <span>PoE 1 / PoE 2（國際服・台服・騰訊服）</span>
       <span>Chrome / Edge / Brave</span>
       <span>繁中 / 簡中 / English</span>
@@ -155,6 +155,7 @@
       <a href="#live-search"><span class="idx">05</span>搜尋主控台</a>
       <a href="#affix"><span class="idx">07</span>詞綴與 T 階</a>
       <a href="#results"><span class="idx">08</span>結果強化</a>
+      <a href="#result-board"><span class="idx">09</span>結果區快篩與賣家</a>
     </div>
   </div>
 </header>
@@ -465,12 +466,12 @@
         <table>
           <thead><tr><th>功能</th><th>說明</th></tr></thead>
           <tbody>
-            <tr><td>價格換算與排序</td><td>依 <code>poe.ninja</code> 匯率將各式通貨折算為混沌石或神聖石等值，並支援依換算價排序（僅國際服）。</td></tr>
+            <tr><td>價格換算與排序</td><td>國際服依 <code>poe.ninja</code>、台服依官方通貨交易所 CDN 折算等值通貨並支援換算價排序，PoE 2 另提供崇高／混沌／神聖三層匯率換算（騰訊服不支援）。</td></tr>
             <tr><td>自訂結果詞綴高亮</td><td>自動標示符合篩選條件的詞綴，並可在設定選擇 4 種樣式（發光框線、簡約框線、左側色條、純底色）與 5 種強調色。</td></tr>
             <tr><td>常駐階級與數值範圍</td><td>可選擇常駐展開每條詞綴的前後綴階級與完整骰值區間（如 <code>P5 [55–69]</code>），不必按住 <kbd>Alt</kbd>。</td></tr>
-            <tr><td>懸停對齊與詞綴快篩</td><td>滑鼠移到詞綴時顯示橫向對齊高亮指引，右側出現「<code>+和</code>／<code>-不</code>」按鈕快速帶入篩選（不自動重搜）。</td></tr>
+            <tr><td>懸停對齊與詞綴快篩</td><td>滑鼠移到詞綴時顯示橫向對齊指引與浮動詞綴名稱（不遮擋點擊），右側出現「<code>+和</code>／<code>-不</code>」按鈕快速帶入篩選（不自動重搜）。</td></tr>
             <tr><td>左上角捷徑列</td><td>滑過結果卡片左側顯示釘選、<code>相似</code>（找相似）、<code>PoB</code>（複製英文物品文字，台／騰訊服自動轉英文）與 <code>DB</code>（開啟 PoEDB）。</td></tr>
-            <tr><td>符文覆寫試算（PoE 2）</td><td>試算符文覆寫後的 DPS／防禦數值，並支援依試算結果排序。</td></tr>
+            <tr><td>符文覆寫與排序工具列（PoE 2）</td><td>內嵌於結果數列左側（<code>20%物</code>／<code>20%防</code>／<code>排序</code>），試算含大階元素符文在內的覆寫 DPS／防禦數值、記憶符文選擇，並支援依試算結果排序與排序橫幅提示。</td></tr>
           </tbody>
         </table>
       </div>
@@ -512,29 +513,102 @@
 
     <section id="result-board">
       <span class="meta-code sec-num">09 · 搜尋結果看板</span>
-      <h2>搜尋結果看板</h2>
-      <p>將目前搜尋已取得的結果集中到側邊欄整理（從側邊欄分頁或官方結果數旁的「看板」按鈕開啟），預設不更動官方列表，也可手動開啟同步過濾直接篩選官方結果列。</p>
+      <h2>搜尋結果看板與結果區快篩</h2>
+      <p>除了側邊欄集中整理本次搜尋結果，v1.16.0 更將「<strong>二次篩選</strong>」與「<strong>賣家 ≥ 2</strong>」直接內嵌於官方結果數列右側，免開側邊欄即可即時篩選官方結果列、切換多件直購賣家並依倉庫分組一鍵前往藏身處（兩端篩選狀態即時互通）。</p>
+
+      <h3>官方結果區：二次篩選與多件賣家工作帶</h3>
       <ol class="steps">
-        <li><strong>物品清單與獨立詞綴篩選</strong>：依關鍵字、價格區間、隱藏已售出與只看可直購篩選排序；展開「必含獨立詞綴篩選」可依單詞／複合詞綴與階級區間（<code>T1</code>、<code>T1–T2</code>、<code>T1–T3</code>）精準過濾，並一鍵同步過濾左側官方列表。</li>
-        <li><strong>賣家清單與倉庫分組</strong>：依可直購件數與總價排序，找出同一間藏身處可一次買齊多件的賣家，自動依倉庫分頁分組。</li>
-        <li><strong>一鍵複製倉庫搜尋字串</strong>：勾選該賣家倉庫內要購買的物品後，一鍵複製 <code>regex</code> 貼進對方倉庫搜尋框，立刻高亮全部目標。</li>
-        <li><strong>批次載入與過期重整</strong>：可記憶每次載入筆數（下 10／20／30／50 筆）或一次「載入全部」（上限 100 筆）；前往藏身處連結過期時會自動重新整理再前往。</li>
+        <li><strong>結果列快篩按鈕（窄版自動摺疊）</strong>：在官方結果數列右側提供「<code>二次篩選</code>」與「<code>賣家 ≥ 2</code>」分割鈕；處於雙欄模式或較窄視窗時會自動摺疊為純圖示與條件數徽記，不與筆數標題重疊。</li>
+        <li><strong>二次篩選浮動面板</strong>：直接依關鍵字、多幣別價格區間（PoE 2 支援崇高／混沌／神聖切換）、只看可直購／隱藏已售出，以及「必含獨立詞綴與 T 階（<code>T1</code>、<code>T1–T2</code>、<code>T1–T3</code>）」純 CSS 過濾官方列表，不改動官方排序。</li>
+        <li><strong>賣家 ≥ 2 與內嵌倉庫搜尋工作帶</strong>：點左側快速開關、點右側 <code>▾</code> 調整最低件數門檻；啟用後會在結果列上方嵌入賣家工作帶（絕不遮擋下方結果卡），依可直購件數優先排列，選取賣家即可按倉庫分組勾選商品、展開預覽倉庫搜尋 <code>regex</code>，點「前往藏身處」並會自動複製該分倉搜尋字串。</li>
+        <li><strong>同步過濾橫幅與批次載入</strong>：篩選生效時於結果列上方顯示「看板篩選中」橫幅，呈現命中／已取得筆數、個別清除鈕與分割批次載入鈕（預設載入或切換 <code>+10</code>／<code>+20</code>／<code>+30</code>／<code>+50</code>／<code>載入全部</code>，上限 100 筆）。</li>
       </ol>
+
+      <div class="tour ledger-frame" data-tour>
+        <div class="tour-bar">
+          <span class="tour-hint">結果區二次篩選實機畫面 · 點選下方項目或圖上編號檢視位置</span>
+          <div class="actions">
+            <button type="button" class="tour-zoom-btn" data-tour-reset hidden>顯示全圖</button>
+            <button type="button" class="tour-zoom-btn" data-lightbox-src="../assets/poexd/result-official-filter.webp" data-lightbox-alt="官方結果區內嵌二次篩選浮動面板與同步過濾橫幅" data-lightbox-caption="結果區二次篩選：多幣別價格區間、必含獨立詞綴與 T 階過濾、同步過濾橫幅與批次載入">原圖放大</button>
+          </div>
+        </div>
+        <div class="tour-stage">
+          <div class="tour-canvas">
+            <img src="../assets/poexd/result-official-filter.webp" width="1255" height="600" loading="lazy" alt="官方結果區內嵌二次篩選實機畫面：結果數列右側顯示二次篩選 1 徽記，開啟二次篩選浮動面板套用「單詞 增加#%物理傷害 T1」從 100 筆雙子之弓中精準篩出 2 筆，左側官方結果卡高亮顯示增加 176% 物理傷害 P1 [170—179]">
+            <div class="tour-overlay"><div class="tour-box" hidden></div></div>
+          </div>
+        </div>
+        <div class="tour-list">
+          <button type="button" class="tour-item" data-num="01" data-label="二次篩選按鈕與徽記" data-rect="72.2,1.1,9.4,5.6" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">01</span>二次篩選與條件徽記</span>
+            <span class="tour-item-desc">免開側邊欄直接點擊開啟，右側即時顯示生效條件數，窄版自動摺疊為圖示。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="02" data-label="關鍵字與多幣別價格" data-rect="52.2,14.8,29.3,12.2" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">02</span>關鍵字與多幣別價格區間</span>
+            <span class="tour-item-desc">依物品／賣家關鍵字與自選換算幣別（如崇高／混沌／神聖）設定價格上下限。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="03" data-label="必含獨立詞綴與 T 階" data-rect="52.2,27.6,29.3,57.2" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">03</span>必含獨立詞綴與 T 階</span>
+            <span class="tour-item-desc">區分單詞、複合與有 T1 詞綴並指定階級門檻（如單詞物理% T1 從 74 件中精準篩出 2 件）。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="04" data-label="同步過濾與批次載入橫幅" data-rect="0.4,7.4,24.5,7.2" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">04</span>同步過濾與批次載入橫幅</span>
+            <span class="tour-item-desc">顯示命中／已取得筆數與清除鈕，右側可批次載入更多結果或一鍵恢復官方列表。</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="tour ledger-frame" data-tour>
+        <div class="tour-bar">
+          <span class="tour-hint">結果區賣家與倉庫工作帶實機畫面 · 點選下方項目或圖上編號檢視位置</span>
+          <div class="actions">
+            <button type="button" class="tour-zoom-btn" data-tour-reset hidden>顯示全圖</button>
+            <button type="button" class="tour-zoom-btn" data-lightbox-src="../assets/poexd/result-official-sellers.webp" data-lightbox-alt="官方結果區內嵌賣家與倉庫搜尋工作帶" data-lightbox-caption="結果區賣家工作帶：依件數排序多件賣家、分倉勾選商品、展開 Regex 預覽並一鍵前往藏身處">原圖放大</button>
+          </div>
+        </div>
+        <div class="tour-stage">
+          <div class="tour-canvas">
+            <img src="../assets/poexd/result-official-sellers.webp" width="1255" height="776" loading="lazy" alt="官方結果區內嵌賣家與倉庫搜尋工作帶實機畫面：結果數列右側啟用賣家 ≥ 2，結果上方嵌入 6 位賣家晶片列並展開 5 件賣家的倉庫 M 分組、商品勾選清單、倉庫搜尋 regex 與前往藏身處按鈕，下方顯示對應官方結果卡">
+            <div class="tour-overlay"><div class="tour-box" hidden></div></div>
+          </div>
+        </div>
+        <div class="tour-list">
+          <button type="button" class="tour-item" data-num="01" data-label="賣家 ≥ 2 分割鈕" data-rect="81.9,0.8,9.3,4.3" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">01</span>賣家 ≥ 2 分割鈕</span>
+            <span class="tour-item-desc">左鍵立即篩出多件直購賣家，點右側箭頭調整最低件數門檻與批次載入。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="02" data-label="同步過濾與批次載入" data-rect="0.4,5.8,99.2,5.5" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">02</span>同步過濾與批次載入</span>
+            <span class="tour-item-desc">即時顯示目前賣家篩選筆數，右側可直接載入全部結果找出更多多件賣家。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="03" data-label="件數優先賣家晶片列" data-rect="0.4,12.2,99.2,10.5" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">03</span>件數優先賣家晶片列</span>
+            <span class="tour-item-desc">依可直購件數與總價排序列出符合賣家，點擊任一晶片只看該賣家商品。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="04" data-label="分倉挑選、Regex 與前往藏身處" data-rect="0.4,26.5,99.2,30.9" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">04</span>分倉挑選、Regex 與前往</span>
+            <span class="tour-item-desc">按倉庫分組勾選目標與展開 Regex 預覽，點「前往藏身處」自動複製搜尋字串。</span>
+          </button>
+        </div>
+      </div>
+
+      <h3>側邊欄搜尋結果看板</h3>
+      <p>想在側邊欄常駐檢視清單、比較最低價與中位數，或一邊保留官方列表一邊集中處理多件賣家時，也可從側邊欄分頁開啟「搜尋結果看板」（前往藏身處連結過期時會自動重新整理再前往）。</p>
 
       <div class="view-switcher ledger-frame" data-view-switcher>
         <div class="view-switcher-bar">
           <div class="tab-strip" role="tablist" aria-label="切換搜尋結果看板檢視">
-            <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="items" data-src="../assets/poexd/result-board-items.webp" data-alt="搜尋結果看板物品檢視：套用單詞最大生命條件並開啟同步過濾" data-caption="物品檢視：必含獨立詞綴與 T 階過濾，並可同步過濾官方結果列"><span class="idx">01</span>物品檢視</button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="sellers" data-src="../assets/poexd/result-board-sellers.webp" data-alt="搜尋結果看板賣家檢視：展開多件可直購賣家並依倉庫分組" data-caption="賣家檢視：依倉庫分組多件直購商品，一鍵複製倉庫搜尋字串"><span class="idx">02</span>賣家倉庫分組</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="items" data-src="../assets/poexd/result-board-items.webp" data-alt="搜尋結果看板物品檢視：套用單詞最大生命條件並開啟同步過濾" data-caption="側邊欄物品檢視：必含獨立詞綴與 T 階過濾，並可同步過濾官方結果列"><span class="idx">01</span>側邊欄物品檢視</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="sellers" data-src="../assets/poexd/result-board-sellers.webp" data-alt="搜尋結果看板賣家檢視：展開多件可直購賣家並依倉庫分組" data-caption="側邊欄賣家檢視：依倉庫分組多件直購商品，一鍵複製倉庫搜尋字串"><span class="idx">02</span>側邊欄賣家分組</button>
           </div>
           <span class="meta-code">點擊截圖放大</span>
         </div>
         <div class="view-switcher-stage">
-          <button type="button" class="view-switcher-btn" data-vs-shot-btn data-lightbox-src="../assets/poexd/result-board-items.webp" data-lightbox-alt="搜尋結果看板物品檢視" data-lightbox-caption="物品檢視：必含獨立詞綴與 T 階過濾，並可同步過濾官方結果列">
+          <button type="button" class="view-switcher-btn" data-vs-shot-btn data-lightbox-src="../assets/poexd/result-board-items.webp" data-lightbox-alt="搜尋結果看板物品檢視" data-lightbox-caption="側邊欄物品檢視：必含獨立詞綴與 T 階過濾，並可同步過濾官方結果列">
             <img data-vs-img src="../assets/poexd/result-board-items.webp" width="524" height="800" loading="lazy" alt="搜尋結果看板物品檢視：套用「單詞 # 最大生命」條件並開啟同步過濾，列表下方直接標示各件裝備的對應詞綴數值">
           </button>
         </div>
-        <div class="view-switcher-cap"><span data-vs-cap>物品檢視：必含獨立詞綴與 T 階過濾，並可同步過濾官方結果列</span></div>
+        <div class="view-switcher-cap"><span data-vs-cap>側邊欄物品檢視：必含獨立詞綴與 T 階過濾，並可同步過濾官方結果列</span></div>
       </div>
 
       <div class="note"><p>搜尋結果看板不保存歷史資料，換成下一個搜尋就會重新整理；想長期保留下來慢慢比價的裝備請使用「釘選物品」。</p></div>
@@ -668,7 +742,7 @@
         </details>
         <details class="faq">
           <summary>為什麼價格換算沒有出現？</summary>
-          <div><p>價格資料來自 <code>poe.ninja</code>，只提供國際服；台服與騰訊服目前不支援價格換算。</p></div>
+          <div><p>國際服價格匯率來自 <code>poe.ninja</code>，台服則透過官方通貨交易所 CDN 取得匯率（PoE 2 支援崇高／混沌／神聖三層換算）；騰訊服目前不支援價格換算。</p></div>
         </details>
         <details class="faq">
           <summary>為什麼找不到舊版的圓角設定或卡片色？</summary>

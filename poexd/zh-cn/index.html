@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PoeXD Extension v1.15.0 使用教程 — 流放之路 PoE 1 &amp; PoE 2 市集汉化与交易插件</title>
-<meta name="description" content="PoeXD Extension v1.15.0 完整使用教程：流放之路（PoE 1 / PoE 2）宽屏双栏布局、找相似估价与 Pareto 成本分析、线上搜索主控台、词缀标签筛选与 T 阶、搜索结果强化与看板、置顶物品、PoB 购物清单、书签历史、市集汉化、12 款官方市集主题与游戏数据更新。">
+<title>PoeXD Extension v1.16.0 使用教程 — 流放之路 PoE 1 &amp; PoE 2 市集汉化与交易插件</title>
+<meta name="description" content="PoeXD Extension v1.16.0 完整使用教程：流放之路（PoE 1 / PoE 2）宽屏双栏布局、找相似估价与 Pareto 成本分析、线上搜索主控台、词缀标签筛选与 T 阶、搜索结果强化与结果区内嵌次级筛选及卖家工作带、置顶物品、PoB 购物清单、书签历史、市集汉化、12 款官方市集主题与游戏数据更新。">
 <link rel="canonical" href="https://yehshune.github.io/poexd/zh-cn/">
 <link rel="alternate" hreflang="zh-Hant-TW" href="https://yehshune.github.io/poexd/">
 <link rel="alternate" hreflang="zh-Hans-CN" href="https://yehshune.github.io/poexd/zh-cn/">
@@ -14,11 +14,11 @@
 <meta property="og:url" content="https://yehshune.github.io/poexd/zh-cn/">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="zh_TW">
-<meta property="og:title" content="PoeXD Extension v1.15.0 使用教程 — 流放之路市集汉化与交易助手">
+<meta property="og:title" content="PoeXD Extension v1.16.0 使用教程 — 流放之路市集汉化与交易助手">
 <meta property="og:description" content="《流放之路》（Path of Exile 1 &amp; 2）官方交易市集辅助浏览器插件的完整使用说明">
 <meta property="og:image" content="https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PoeXD Extension v1.15.0 使用教程 — 流放之路市集汉化与交易助手">
+<meta name="twitter:title" content="PoeXD Extension v1.16.0 使用教程 — 流放之路市集汉化与交易助手">
 <meta name="twitter:description" content="《流放之路》（Path of Exile 1 &amp; 2）官方交易市集辅助浏览器插件的完整使用说明">
 <meta name="twitter:image" content="https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,7 +34,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "PoeXD Extension",
-      "softwareVersion": "1.15.0",
+      "softwareVersion": "1.16.0",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Chrome, Edge, Brave",
       "inLanguage": "zh-Hans-CN",
@@ -68,7 +68,7 @@
           "name": "为什么价格换算没有出现？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "价格数据来自 poe.ninja，仅提供国际服；国服（腾讯服）与台服目前不支持价格换算。"
+            "text": "国际服汇率来自 poe.ninja，台服则通过官方通货交易所 CDN 获取汇率（PoE 2 支持崇高／混沌／神圣三层换算）；国服（腾讯服）目前不支持价格换算。"
           }
         },
         {
@@ -120,7 +120,7 @@
 
 <header class="guide-hero">
   <div class="wrap hero-enter">
-    <p class="crumb"><a href="../../zh-cn/">首页</a> / <a href="../../zh-cn/#works">作品</a> / PoeXD Extension v1.15.0</p>
+    <p class="crumb"><a href="../../zh-cn/">首页</a> / <a href="../../zh-cn/#works">作品</a> / PoeXD Extension v1.16.0</p>
     <div class="guide-title-row">
       <div class="guide-logo" aria-hidden="true">
         <svg viewBox="0 0 512 512" fill="none">
@@ -138,7 +138,7 @@
     </div>
     <p class="lead">PoeXD 会在《流放之路》<span class="nowrap">PoE 1／PoE 2</span> 官方网页市集旁加上可折叠的侧边工作台，提供宽屏双栏布局、找相似估价与加工试算、集中实时搜索、词缀标签与 T 阶、PoB 购物清单与国际服中文汉化。</p>
     <div class="guide-specs">
-      <span>版本 v1.15.0</span>
+      <span>版本 v1.16.0</span>
       <span>PoE 1 / PoE 2（国际服・国服腾讯服・台服）</span>
       <span>Edge / Chrome / Brave</span>
       <span>简中 / 繁中 / English</span>
@@ -155,6 +155,7 @@
       <a href="#live-search"><span class="idx">05</span>搜索主控台</a>
       <a href="#affix"><span class="idx">07</span>词缀与 T 阶</a>
       <a href="#results"><span class="idx">08</span>结果强化</a>
+      <a href="#result-board"><span class="idx">09</span>结果区快筛与卖家</a>
     </div>
   </div>
 </header>
@@ -465,12 +466,12 @@
         <table>
           <thead><tr><th>功能</th><th>说明</th></tr></thead>
           <tbody>
-            <tr><td>价格换算与排序</td><td>按 <code>poe.ninja</code> 汇率将各式通货折算为混沌石或神圣石等值，并支持按换算价排序（仅国际服）。</td></tr>
+            <tr><td>价格换算与排序</td><td>国际服按 <code>poe.ninja</code>、台服按官方通货交易所 CDN 折算等值通货并支持换算价排序，PoE 2 另提供崇高／混沌／神圣三层汇率换算（国服腾讯服不支持）。</td></tr>
             <tr><td>自定义结果词缀高亮</td><td>自动标示符合筛选条件的词缀，并可在设置选择 4 种样式（发光框线、简约框线、左侧色条、纯底色）与 5 种强调色。</td></tr>
             <tr><td>常驻阶级与数值范围</td><td>可选择常驻展开每条词缀的前后缀阶级与完整骰值区间（如 <code>P5 [55–69]</code>），不必按住 <kbd>Alt</kbd>。</td></tr>
-            <tr><td>悬停对齐与词缀快筛</td><td>鼠标移到词缀时显示横向对齐高亮指引，右侧出现「<code>+和</code>／<code>-不</code>」按钮快速带入筛选（不自动重搜）。</td></tr>
+            <tr><td>悬停对齐与词缀快筛</td><td>鼠标移到词缀时显示横向对齐指引与浮动词缀名称（不遮挡点击），右侧出现「<code>+和</code>／<code>-不</code>」按钮快速带入筛选（不自动重搜）。</td></tr>
             <tr><td>左上角快捷栏</td><td>滑过结果卡片左侧显示置顶、<code>相似</code>（找相似）、<code>PoB</code>（复制英文物品文字，国／台服自动转英文）与 <code>DB</code>（打开 PoEDB）。</td></tr>
-            <tr><td>符文覆写试算（PoE 2）</td><td>试算符文覆写后的 DPS／防御数值，并支持按试算结果排序。</td></tr>
+            <tr><td>符文覆写与排序工具栏（PoE 2）</td><td>内嵌于结果数栏左侧（<code>20%物</code>／<code>20%防</code>／<code>排序</code>），试算含高阶元素符文在内的覆写 DPS／防御数值、记忆符文选择，并支持按试算结果排序与排序横幅提示。</td></tr>
           </tbody>
         </table>
       </div>
@@ -512,29 +513,102 @@
 
     <section id="result-board">
       <span class="meta-code sec-num">09 · 搜索结果看板</span>
-      <h2>搜索结果看板</h2>
-      <p>将当前搜索已取得的结果集中到侧边栏整理（从侧边栏分页或官方结果数旁的「看板」按钮打开），默认不改动官方列表，也可手动开启同步过滤直接筛选官方结果列。</p>
+      <h2>搜索结果看板与结果区快筛</h2>
+      <p>除了在侧边栏集中整理本次搜索结果，v1.16.0 更将「<strong>二次筛选</strong>」与「<strong>卖家 ≥ 2</strong>」直接内嵌于官方结果数栏右侧，免开侧边栏即可实时筛选官方结果列、切换多件直购卖家并按仓库分组一键前往藏身处（两端筛选状态实时互通）。</p>
+
+      <h3>官方结果区：二次筛选与多件卖家工作带</h3>
       <ol class="steps">
-        <li><strong>物品清单与独立词缀筛选</strong>：按关键字、价格区间、隐藏已售出与仅看可直购筛选排序；展开「必含独立词缀筛选」可按单词／复合词缀与阶级区间（<code>T1</code>、<code>T1–T2</code>、<code>T1–T3</code>）精准过滤，并一键同步过滤左侧官方列表。</li>
-        <li><strong>卖家清单与仓库分组</strong>：按可直购件数与总价排序，找出同一间藏身处可一次买齐多件的卖家，自动按仓库页签分组。</li>
-        <li><strong>一键复制仓库搜索字符串</strong>：勾选该卖家仓库内要购买的物品后，一键复制 <code>regex</code> 贴进对方仓库搜索框，立刻高亮全部目标。</li>
-        <li><strong>批量加载与过期刷新</strong>：可记忆每次加载条数（下 10／20／30／50 条）或一次「加载全部」（上限 100 条）；前往藏身处链接过期时会自动重新刷新再前往。</li>
+        <li><strong>结果栏快筛按钮（窄版自动折叠）</strong>：在官方结果数栏右侧提供「<code>二次筛选</code>」与「<code>卖家 ≥ 2</code>」分割按钮；处于双栏布局或较窄窗口时会自动折叠为纯图标与条件数徽章，不与条数标题重叠。</li>
+        <li><strong>二次筛选浮动面板</strong>：直接按关键字、多币别价格区间（PoE 2 支持崇高／混沌／神圣切换）、仅看可直购／隐藏已售出，以及「必含独立词缀与 T 阶（<code>T1</code>、<code>T1–T2</code>、<code>T1–T3</code>）」纯 CSS 过滤官方列表，不改动官方排序。</li>
+        <li><strong>卖家 ≥ 2 与内嵌仓库搜索工作带</strong>：点左侧快速开关、点右侧 <code>▾</code> 调整最低件数阈值；启用后会在结果列上方嵌入卖家工作带（绝不遮挡下方结果卡），按可直购件数优先排列，选中卖家即可按仓库分组勾选商品、展开预览仓库搜索 <code>regex</code>，点「前往藏身处」更会自动复制该分仓搜索字符串。</li>
+        <li><strong>同步过滤横幅与批量加载</strong>：筛选生效时在结果列上方显示「看板筛选中」横幅，展示命中／已取得条数、单独清除按钮与分割批量加载按钮（默认加载或切换 <code>+10</code>／<code>+20</code>／<code>+30</code>／<code>+50</code>／<code>加载全部</code>，上限 100 条）。</li>
       </ol>
+
+      <div class="tour ledger-frame" data-tour>
+        <div class="tour-bar">
+          <span class="tour-hint">结果区二次筛选实机画面 · 点击下方项目或图上编号查看位置</span>
+          <div class="actions">
+            <button type="button" class="tour-zoom-btn" data-tour-reset hidden>显示全图</button>
+            <button type="button" class="tour-zoom-btn" data-lightbox-src="../../assets/poexd/result-official-filter.webp" data-lightbox-alt="官方结果区内嵌二次筛选浮动面板与同步过滤横幅" data-lightbox-caption="结果区二次筛选：多币别价格区间、必含独立词缀与 T 阶过滤、同步过滤横幅与批量加载">原图放大</button>
+          </div>
+        </div>
+        <div class="tour-stage">
+          <div class="tour-canvas">
+            <img src="../../assets/poexd/result-official-filter.webp" width="1255" height="600" loading="lazy" alt="官方结果区内嵌二次筛选实机画面：结果数栏右侧显示二次筛选 1 徽章，打开二次筛选浮动面板套用「单词 增加#%物理伤害 T1」从 100 条双子之弓中精准筛出 2 条，左侧官方结果卡高亮显示增加 176% 物理伤害 P1 [170—179]">
+            <div class="tour-overlay"><div class="tour-box" hidden></div></div>
+          </div>
+        </div>
+        <div class="tour-list">
+          <button type="button" class="tour-item" data-num="01" data-label="二次筛选按钮与徽章" data-rect="72.2,1.1,9.4,5.6" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">01</span>二次筛选与条件徽章</span>
+            <span class="tour-item-desc">免开侧边栏直接点击打开，右侧实时显示生效条件数，窄版自动折叠为图标。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="02" data-label="关键字与多币别价格" data-rect="52.2,14.8,29.3,12.2" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">02</span>关键字与多币别价格区间</span>
+            <span class="tour-item-desc">按物品／卖家关键字与自选换算币别（如崇高／混沌／神圣）设定价格上下限。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="03" data-label="必含独立词缀与 T 阶" data-rect="52.2,27.6,29.3,57.2" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">03</span>必含独立词缀与 T 阶</span>
+            <span class="tour-item-desc">区分单词、复合与有 T1 词缀并指定阶级门槛（如单词物理% T1 从 74 件中精准筛出 2 件）。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="04" data-label="同步过滤与批量加载横幅" data-rect="0.4,7.4,24.5,7.2" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">04</span>同步过滤与批量加载横幅</span>
+            <span class="tour-item-desc">显示命中／已取得条数与清除按钮，右侧可批量加载更多结果或一键恢复官方列表。</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="tour ledger-frame" data-tour>
+        <div class="tour-bar">
+          <span class="tour-hint">结果区卖家与仓库工作带实机画面 · 点击下方项目或图上编号查看位置</span>
+          <div class="actions">
+            <button type="button" class="tour-zoom-btn" data-tour-reset hidden>显示全图</button>
+            <button type="button" class="tour-zoom-btn" data-lightbox-src="../../assets/poexd/result-official-sellers.webp" data-lightbox-alt="官方结果区内嵌卖家与仓库搜索工作带" data-lightbox-caption="结果区卖家工作带：按件数排序多件卖家、分仓勾选商品、展开 Regex 预览并一键前往藏身处">原图放大</button>
+          </div>
+        </div>
+        <div class="tour-stage">
+          <div class="tour-canvas">
+            <img src="../../assets/poexd/result-official-sellers.webp" width="1255" height="776" loading="lazy" alt="官方结果区内嵌卖家与仓库搜索工作带实机画面：结果数栏右侧启用卖家 ≥ 2，结果上方嵌入 6 位卖家标签栏并展开 5 件卖家的仓库 M 分组、商品勾选清单、仓库搜索 regex 与前往藏身处按钮，下方显示对应官方结果卡">
+            <div class="tour-overlay"><div class="tour-box" hidden></div></div>
+          </div>
+        </div>
+        <div class="tour-list">
+          <button type="button" class="tour-item" data-num="01" data-label="卖家 ≥ 2 分割按钮" data-rect="81.9,0.8,9.3,4.3" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">01</span>卖家 ≥ 2 分割按钮</span>
+            <span class="tour-item-desc">左键立即筛出多件直购卖家，点右侧箭头调整最低件数阈值与批量加载。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="02" data-label="同步过滤与批量加载" data-rect="0.4,5.8,99.2,5.5" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">02</span>同步过滤与批量加载</span>
+            <span class="tour-item-desc">实时显示当前卖家筛选条数，右侧可直接加载全部结果找出更多多件卖家。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="03" data-label="件数优先卖家标签栏" data-rect="0.4,12.2,99.2,10.5" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">03</span>件数优先卖家标签栏</span>
+            <span class="tour-item-desc">按可直购件数与总价排序列出符合卖家，点击任一标签只看该卖家商品。</span>
+          </button>
+          <button type="button" class="tour-item" data-num="04" data-label="分仓挑选、Regex 与前往藏身处" data-rect="0.4,26.5,99.2,30.9" aria-pressed="false">
+            <span class="tour-item-head"><span class="tour-item-num">04</span>分仓挑选、Regex 与前往</span>
+            <span class="tour-item-desc">按仓库分组勾选目标与展开 Regex 预览，点「前往藏身处」自动复制搜索字符串。</span>
+          </button>
+        </div>
+      </div>
+
+      <h3>侧边栏搜索结果看板</h3>
+      <p>想在侧边栏常驻查看清单、对比最低价与中位数，或一边保留官方列表一边集中处理多件卖家时，也可从侧边栏页签打开「搜索结果看板」（前往藏身处链接过期时会自动重新刷新再前往）。</p>
 
       <div class="view-switcher ledger-frame" data-view-switcher>
         <div class="view-switcher-bar">
           <div class="tab-strip" role="tablist" aria-label="切换搜索结果看板视图">
-            <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="items" data-src="../../assets/poexd/result-board-items.webp" data-alt="搜索结果看板物品视图：套用单词最大生命条件并开启同步过滤" data-caption="物品视图：必含独立词缀与 T 阶过滤，并可同步过滤官方结果列"><span class="idx">01</span>物品视图</button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="sellers" data-src="../../assets/poexd/result-board-sellers.webp" data-alt="搜索结果看板卖家视图：展开多件可直购卖家并按仓库分组" data-caption="卖家视图：按仓库分组多件直购商品，一键复制仓库搜索字符串"><span class="idx">02</span>卖家仓库分组</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="items" data-src="../../assets/poexd/result-board-items.webp" data-alt="搜索结果看板物品视图：套用单词最大生命条件并开启同步过滤" data-caption="侧边栏物品视图：必含独立词缀与 T 阶过滤，并可同步过滤官方结果列"><span class="idx">01</span>侧边栏物品视图</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="sellers" data-src="../../assets/poexd/result-board-sellers.webp" data-alt="搜索结果看板卖家视图：展开多件可直购卖家并按仓库分组" data-caption="侧边栏卖家视图：按仓库分组多件直购商品，一键复制仓库搜索字符串"><span class="idx">02</span>侧边栏卖家分组</button>
           </div>
           <span class="meta-code">点击截图放大</span>
         </div>
         <div class="view-switcher-stage">
-          <button type="button" class="view-switcher-btn" data-vs-shot-btn data-lightbox-src="../../assets/poexd/result-board-items.webp" data-lightbox-alt="搜索结果看板物品视图" data-lightbox-caption="物品视图：必含独立词缀与 T 阶过滤，并可同步过滤官方结果列">
+          <button type="button" class="view-switcher-btn" data-vs-shot-btn data-lightbox-src="../../assets/poexd/result-board-items.webp" data-lightbox-alt="搜索结果看板物品视图" data-lightbox-caption="侧边栏物品视图：必含独立词缀与 T 阶过滤，并可同步过滤官方结果列">
             <img data-vs-img src="../../assets/poexd/result-board-items.webp" width="524" height="800" loading="lazy" alt="搜索结果看板物品视图：套用「单词 # 最大生命」条件并开启同步过滤，列表下方直接标示各件装备的对应词缀数值">
           </button>
         </div>
-        <div class="view-switcher-cap"><span data-vs-cap>物品视图：必含独立词缀与 T 阶过滤，并可同步过滤官方结果列</span></div>
+        <div class="view-switcher-cap"><span data-vs-cap>侧边栏物品视图：必含独立词缀与 T 阶过滤，并可同步过滤官方结果列</span></div>
       </div>
 
       <div class="note"><p>搜索结果看板不保存历史数据，换成下一个搜索就会重新刷新；想长期保留下来慢慢比价的装备请使用「置顶物品」。</p></div>
@@ -668,7 +742,7 @@
         </details>
         <details class="faq">
           <summary>为什么价格换算没有出现？</summary>
-          <div><p>价格数据来自 <code>poe.ninja</code>，仅提供国际服；国服（腾讯服）与台服目前不支持价格换算。</p></div>
+          <div><p>国际服价格汇率来自 <code>poe.ninja</code>，台服则通过官方通货交易所 CDN 获取汇率（PoE 2 支持崇高／混沌／神圣三层换算）；国服（腾讯服）目前不支持价格换算。</p></div>
         </details>
         <details class="faq">
           <summary>为什么找不到旧版的圆角设置或卡片色？</summary>

@@ -40,7 +40,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "PoeXD Extension",
-      "softwareVersion": "1.15.0",
+      "softwareVersion": "1.16.0",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Chrome, Edge, Brave",
       "inLanguage": ["zh-Hant-TW", "zh-Hans-CN", "en"],
@@ -113,7 +113,7 @@
     <div class="wrap">
       <div class="featured-head">
         <div>
-          <span class="meta-code">主力代表作 · v1.15.0</span>
+          <span class="meta-code">主力代表作 · v1.16.0</span>
           <div class="featured-title-row">
             <div class="featured-logo" aria-hidden="true">
               <svg viewBox="0 0 512 512" fill="none">
@@ -139,7 +139,7 @@
 
       <div class="workbench ledger-frame" data-workbench>
         <div class="workbench-bar">
-          <div class="tab-strip" role="tablist" aria-label="PoeXD v1.15.0 實機功能預覽">
+          <div class="tab-strip" role="tablist" aria-label="PoeXD v1.16.0 實機功能預覽">
             <button
               type="button"
               class="tab-btn"
@@ -147,7 +147,7 @@
               aria-selected="true"
               data-tab="twocol"
               data-src="assets/poexd/two-column-overview.webp"
-              data-alt="PoeXD v1.15.0 寬螢幕雙欄版面：左側為 PoB 購物清單側邊欄，中間固定官方篩選欄與只看已填屬性列，右側顯示兩欄結果與詞綴高亮及數值範圍"
+              data-alt="PoeXD v1.16.0 寬螢幕雙欄版面：左側為 PoB 購物清單側邊欄，中間固定官方篩選欄與只看已填屬性列，右側顯示兩欄結果與詞綴高亮及數值範圍"
               data-status="PoE 1 &amp; PoE 2 · 雙欄工作台"
               data-kicker="01 · 寬螢幕雙欄與側邊欄"
               data-title="篩選與結果並排，不必來回捲動"
@@ -204,14 +204,46 @@
               data-href="poexd/#affix">
               <span class="idx">04</span>詞綴選擇器
             </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-tab="result-filter"
+              data-src="assets/poexd/result-official-filter.webp"
+              data-alt="PoeXD 結果區內嵌二次篩選：在 100 筆雙子之弓結果中套用「單詞 增加#%物理傷害 T1」條件，即時精準篩出 2 筆含 P1 獨立物理%詞綴的裝備"
+              data-status="結果區快篩 · 二次篩選與批次載入"
+              data-kicker="05 · 官方結果區二次篩選"
+              data-title="免開側邊欄，在結果列直接依詞綴與價格再篩選"
+              data-desc="直接內嵌於官方結果數列右側，依關鍵字、多幣別價格區間與必含獨立詞綴（含 T1–T3 階級門檻）即時過濾官方結果，窄版自動摺疊為純圖示。"
+              data-meta="PoE 2 支援崇高／混沌／神聖三層幣別切換價格篩選|結果列上方同步橫幅顯示命中數並提供分割批次載入|與側邊欄搜尋結果看板狀態即時互通，不改動官方排序"
+              data-href="poexd/#result-board">
+              <span class="idx">05</span>結果區快篩
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-tab="result-sellers"
+              data-src="assets/poexd/result-official-sellers.webp"
+              data-alt="PoeXD 結果區賣家與倉庫工作帶：啟用賣家 ≥ 2 後於結果上方嵌入件數優先賣家晶片列，展開倉庫分組、商品勾選、倉庫搜尋 Regex 與前往藏身處"
+              data-status="多件賣家 · 分倉前往與 Regex"
+              data-kicker="06 · 結果區多件賣家與倉庫工作帶"
+              data-title="同一間藏身處一次掃貨，前往即自動複製 Regex"
+              data-desc="點選「賣家 ≥ 2」立即在結果上方嵌入賣家工作帶（不遮擋結果卡），依件數排列多件直購賣家並按倉庫分組勾選商品、展開預覽搜尋字串。"
+              data-meta="右鍵箭頭可調整最低件數門檻並直接批次載入更多結果|支援展開預覽與單獨勾選每個倉庫分頁內的目標商品|點擊分倉「前往藏身處」即自動複製該倉搜尋 Regex"
+              data-href="poexd/#result-board">
+              <span class="idx">06</span>賣家與分倉
+            </button>
           </div>
           <div class="workbench-status" data-wb-status>PoE 1 &amp; PoE 2 · 雙欄工作台</div>
         </div>
 
         <div class="workbench-body">
           <div class="workbench-viewport">
-            <button type="button" class="workbench-shot-btn" data-wb-shot-btn data-lightbox-src="assets/poexd/two-column-overview.webp" data-lightbox-alt="PoeXD v1.15.0 寬螢幕雙欄版面" data-lightbox-caption="01 · 寬螢幕雙欄與側邊欄 — 篩選與結果並排，不必來回捲動">
-              <img data-wb-img src="assets/poexd/two-column-overview.webp" width="1600" height="851" fetchpriority="high" alt="PoeXD v1.15.0 寬螢幕雙欄版面：左側為 PoB 購物清單側邊欄，中間固定官方篩選欄與只看已填屬性列，右側顯示兩欄結果與詞綴高亮及數值範圍">
+            <button type="button" class="workbench-shot-btn" data-wb-shot-btn data-lightbox-src="assets/poexd/two-column-overview.webp" data-lightbox-alt="PoeXD v1.16.0 寬螢幕雙欄版面" data-lightbox-caption="01 · 寬螢幕雙欄與側邊欄 — 篩選與結果並排，不必來回捲動">
+              <img data-wb-img src="assets/poexd/two-column-overview.webp" width="1600" height="851" fetchpriority="high" alt="PoeXD v1.16.0 寬螢幕雙欄版面：左側為 PoB 購物清單側邊欄，中間固定官方篩選欄與只看已填屬性列，右側顯示兩欄結果與詞綴高亮及數值範圍">
             </button>
           </div>
           <aside class="workbench-aside" aria-live="polite">
