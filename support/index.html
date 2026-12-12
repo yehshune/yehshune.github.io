@@ -16,7 +16,10 @@
 <meta name="twitter:title" content="支持開發 · shu (yehshune)">
 <meta name="twitter:description" content="贊助 shu（yehshune）的開源專案（PoeXD Extension 等）。Support yehshune's open-source projects.">
 <meta name="twitter:image" content="https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png">
-<link rel="icon" href="../assets/poexd/logo-300x300.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:wght@500;600&family=Noto+Serif+SC:wght@500;600&family=Noto+Serif+TC:wght@500;600&display=swap">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="stylesheet" href="../assets/site.css">
 <script src="../assets/theme.js"></script>
 </head>
@@ -24,24 +27,24 @@
 <nav class="nav" aria-label="主要導覽" id="site-nav">
   <div class="wrap">
     <a class="brand" id="nav-brand" href="../">
-      <svg class="brand-mark" viewBox="0 0 512 512" fill="none" aria-hidden="true">
-        <defs>
-          <mask id="support-nav-gear-mask">
-            <rect width="512" height="512" fill="white"/>
-            <path d="M 128 256 A 128 128 0 1 1 194 368 L 194 490 L 128 490 Z" fill="black"/>
-            <circle cx="256" cy="256" r="62" fill="white"/>
-          </mask>
-        </defs>
-        <path mask="url(#support-nav-gear-mask)" fill="currentColor" d="M 195.07 36.29 A 228.0 228.0 0 0 1 316.93 36.29 L 322.09 69.36 A 198.0 198.0 0 0 1 341.24 77.29 L 368.27 57.56 A 228.0 228.0 0 0 1 454.44 143.73 L 434.71 170.76 A 198.0 198.0 0 0 1 442.64 189.91 L 475.71 195.07 A 228.0 228.0 0 0 1 475.71 316.93 L 442.64 322.09 A 198.0 198.0 0 0 1 434.71 341.24 L 454.44 368.27 A 228.0 228.0 0 0 1 368.27 454.44 L 341.24 434.71 A 198.0 198.0 0 0 1 322.09 442.64 L 316.93 475.71 A 228.0 228.0 0 0 1 195.07 475.71 L 189.91 442.64 A 198.0 198.0 0 0 1 170.76 434.71 L 143.73 454.44 A 228.0 228.0 0 0 1 57.56 368.27 L 77.29 341.24 A 198.0 198.0 0 0 1 69.36 322.09 L 36.29 316.93 A 228.0 228.0 0 0 1 36.29 195.07 L 69.36 189.91 A 198.0 198.0 0 0 1 77.29 170.76 L 57.56 143.73 A 228.0 228.0 0 0 1 143.73 57.56 L 170.76 77.29 A 198.0 198.0 0 0 1 189.91 69.36 Z"/>
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="29" height="29" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/>
+        <path d="M2 9V2H9M30 23V30H23" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M9.5 8.5L16 17L22.5 8.5M16 17V24.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
       </svg>
       <span>yehshune</span><span class="sub">/ shu</span>
     </a>
     <ul>
       <li><a class="link" id="nav-works" href="../#works">作品</a></li>
-      <li><a class="link" id="nav-guide" href="../poexd/">教學</a></li>
+      <li><a class="link" id="nav-guide" href="../poexd/">PoeXD 教學</a></li>
       <li><a class="link" id="nav-support" href="./" aria-current="page">贊助</a></li>
       <li class="hide-xs"><a class="link" href="https://github.com/yehshune" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
     </ul>
+    <div class="nav-lang-group" role="group" aria-label="語言切換" data-lang-strip>
+      <button type="button" class="nav-lang-btn" data-tab="zh" data-lang="zh" aria-pressed="true">繁</button>
+      <button type="button" class="nav-lang-btn" data-tab="zh-cn" data-lang="zh-cn" aria-pressed="false">简</button>
+      <button type="button" class="nav-lang-btn" data-tab="en" data-lang="en" aria-pressed="false">EN</button>
+    </div>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="切換為淺色模式">
       <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
       <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
@@ -55,15 +58,7 @@
 
     <div class="support-grid">
       <section class="support-info">
-        <div class="support-header">
-          <span class="meta-code" id="kicker">開源維護支持</span>
-          <div class="tab-strip" role="group" aria-label="語言切換" data-lang-strip>
-            <button type="button" class="tab-btn" data-tab="zh" data-lang="zh" aria-pressed="true">繁體中文</button>
-            <button type="button" class="tab-btn" data-tab="zh-cn" data-lang="zh-cn" aria-pressed="false">简体中文</button>
-            <button type="button" class="tab-btn" data-tab="en" data-lang="en" aria-pressed="false">English</button>
-          </div>
-        </div>
-
+        <span class="meta-code" id="kicker">開源維護支持</span>
         <h1 id="title">支持開發</h1>
         <p class="lead" id="desc">我的專案（例如 PoeXD Extension）都免費且開源。如果它們幫你省下在《流亡黯道》市集查詞與切換分頁的時間，歡迎透過頁內贊助管道支持後續維護。</p>
 
@@ -76,7 +71,7 @@
         </div>
       </section>
 
-      <section class="support-console" aria-labelledby="console-heading">
+      <section class="support-console ledger-frame" aria-labelledby="console-heading">
         <span class="meta-code" id="console-kicker">贊助管道</span>
         <h2 id="console-heading">選擇贊助方式</h2>
         <ul class="channels" id="channels"></ul>
@@ -97,7 +92,7 @@
 <template id="icon-kofi">
   <svg viewBox="0 0 32 32" aria-hidden="true">
     <path fill="#fff" d="M4 9.5c0-.83.67-1.5 1.5-1.5h17c.83 0 1.5.67 1.5 1.5V11h1.5a4.5 4.5 0 0 1 0 9H23.6A8.5 8.5 0 0 1 15.5 26h-3A8.5 8.5 0 0 1 4 17.5v-8Zm20 4v4h1.5a2 2 0 0 0 0-4H24Z"/>
-    <path fill="#b83332" d="M14 22.2c-.2 0-.4-.07-.55-.2-2.9-2.43-4.45-3.9-4.45-5.75 0-1.38 1.07-2.45 2.4-2.45.92 0 1.9.53 2.6 1.4.7-.87 1.68-1.4 2.6-1.4 1.33 0 2.4 1.07 2.4 2.45 0 1.85-1.55 3.32-4.45 5.75-.15.13-.35.2-.55.2Z"/>
+    <path fill="#a43432" d="M14 22.2c-.2 0-.4-.07-.55-.2-2.9-2.43-4.45-3.9-4.45-5.75 0-1.38 1.07-2.45 2.4-2.45.92 0 1.9.53 2.6 1.4.7-.87 1.68-1.4 2.6-1.4 1.33 0 2.4 1.07 2.4 2.45 0 1.85-1.55 3.32-4.45 5.75-.15.13-.35.2-.55.2Z"/>
   </svg>
 </template>
 
@@ -119,7 +114,7 @@
       guideHref: '../poexd/',
       docTitle: '支持開發 · shu (yehshune)',
       navLabel: '主要導覽',
-      nav: { works: '作品', guide: '教學', support: '贊助' },
+      nav: { works: '作品', guide: 'PoeXD 教學', support: '贊助' },
       crumbHome: '首頁',
       crumbCur: '贊助支持',
       kicker: '開源維護支持',
@@ -149,7 +144,7 @@
       guideHref: '../poexd/zh-cn/',
       docTitle: '支持开发 · shu (yehshune)',
       navLabel: '主导航',
-      nav: { works: '作品', guide: '教程', support: '赞助' },
+      nav: { works: '作品', guide: 'PoeXD 教程', support: '赞助' },
       crumbHome: '首页',
       crumbCur: '赞助支持',
       kicker: '开源维护支持',
