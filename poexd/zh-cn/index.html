@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PoeXD Extension v1.16.0 使用教程 — 流放之路 PoE 1 &amp; PoE 2 市集汉化与交易插件</title>
-<meta name="description" content="PoeXD Extension v1.16.0 完整使用教程：流放之路（PoE 1 / PoE 2）宽屏双栏布局、找相似估价与 Pareto 成本分析、线上搜索主控台、词缀标签筛选与 T 阶、搜索结果强化与结果区内嵌次级筛选及卖家工作带、置顶物品、PoB 购物清单、书签历史、市集汉化、12 款官方市集主题与游戏数据更新。">
+<title>PoeXD Extension v1.17.0 使用教程 — 流放之路 PoE 1 &amp; PoE 2 市集汉化与交易插件</title>
+<meta name="description" content="PoeXD Extension v1.17.0 完整使用教程：流放之路（PoE 1 / PoE 2）宽屏双栏布局、找相似估价与 Pareto 成本分析、线上搜索主控台、词缀标签筛选与 T 阶、快捷筛选、智能搜索（拼音／注音）、搜索结果强化与结果区内嵌次级筛选及卖家工作带、置顶物品、市集统计售出记录、PoB 购物清单、书签历史、市集汉化、12 款官方市集主题与游戏数据更新。">
 <link rel="canonical" href="https://yehshune.github.io/poexd/zh-cn/">
 <link rel="alternate" hreflang="zh-Hant-TW" href="https://yehshune.github.io/poexd/">
 <link rel="alternate" hreflang="zh-Hans-CN" href="https://yehshune.github.io/poexd/zh-cn/">
@@ -14,11 +14,11 @@
 <meta property="og:url" content="https://yehshune.github.io/poexd/zh-cn/">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="zh_TW">
-<meta property="og:title" content="PoeXD Extension v1.16.0 使用教程 — 流放之路市集汉化与交易助手">
+<meta property="og:title" content="PoeXD Extension v1.17.0 使用教程 — 流放之路市集汉化与交易助手">
 <meta property="og:description" content="《流放之路》（Path of Exile 1 &amp; 2）官方交易市集辅助浏览器插件的完整使用说明">
 <meta property="og:image" content="https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PoeXD Extension v1.16.0 使用教程 — 流放之路市集汉化与交易助手">
+<meta name="twitter:title" content="PoeXD Extension v1.17.0 使用教程 — 流放之路市集汉化与交易助手">
 <meta name="twitter:description" content="《流放之路》（Path of Exile 1 &amp; 2）官方交易市集辅助浏览器插件的完整使用说明">
 <meta name="twitter:image" content="https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,13 +34,13 @@
     {
       "@type": "SoftwareApplication",
       "name": "PoeXD Extension",
-      "softwareVersion": "1.16.0",
+      "softwareVersion": "1.17.0",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Chrome, Edge, Brave",
       "inLanguage": "zh-Hans-CN",
       "url": "https://yehshune.github.io/poexd/zh-cn/",
       "image": "https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png",
-      "description": "PoeXD 会在《流放之路》PoE 1／PoE 2 官方交易市集旁加上可折叠侧边工具栏，提供宽屏双栏布局、找相似估价、线上搜索主控台、词缀筛选与 T 阶、搜索结果看板、置顶物品、PoB 购物清单、游戏数据更新与国际服市集汉化。",
+      "description": "PoeXD 会在《流放之路》PoE 1／PoE 2 官方交易市集旁加上可折叠侧边工具栏，提供宽屏双栏布局、找相似估价、线上搜索主控台、词缀筛选与 T 阶、快捷筛选与智能搜索、搜索结果看板、置顶物品、市集统计、PoB 购物清单、游戏数据更新与国际服市集汉化。",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -60,7 +60,7 @@
           "name": "我的数据会被上传吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "不会。所有个人数据（书签、词缀群组、置顶物品、PoB 清单与设置）都只保存在本地浏览器，没有统计分析或追踪代码。仅「游戏数据更新」默认会向公开静态端点（Cloudflare Workers 与 GitHub Pages）下载公开词缀数据，可随时在设置关闭。"
+            "text": "不会。所有个人数据（书签、词缀群组、置顶物品、PoB 清单、市集统计的售出记录与设置）都只保存在本地浏览器，没有统计分析或追踪代码。仅「游戏数据更新」默认会向公开静态端点（Cloudflare Workers 与 GitHub Pages）下载公开词缀数据，可随时在设置关闭。"
           }
         },
         {
@@ -120,7 +120,7 @@
 
 <header class="guide-hero">
   <div class="wrap hero-enter">
-    <p class="crumb"><a href="../../zh-cn/">首页</a> / <a href="../../zh-cn/#works">作品</a> / PoeXD Extension v1.16.0</p>
+    <p class="crumb"><a href="../../zh-cn/">首页</a> / <a href="../../zh-cn/#works">作品</a> / PoeXD Extension v1.17.0</p>
     <div class="guide-title-row">
       <div class="guide-logo" aria-hidden="true">
         <svg viewBox="0 0 512 512" fill="none">
@@ -136,9 +136,9 @@
       </div>
       <h1>PoeXD Extension 使用教程</h1>
     </div>
-    <p class="lead">PoeXD 会在《流放之路》<span class="nowrap">PoE 1／PoE 2</span> 官方网页市集旁加上可折叠的侧边工作台，提供宽屏双栏布局、找相似估价与加工试算、集中实时搜索、词缀标签与 T 阶、PoB 购物清单与国际服中文汉化。</p>
+    <p class="lead">PoeXD 会在《流放之路》<span class="nowrap">PoE 1／PoE 2</span> 官方网页市集旁加上可折叠的侧边工作台，提供宽屏双栏布局、找相似估价与加工试算、集中实时搜索、词缀标签与 T 阶、快捷筛选与智能搜索、市集统计、PoB 购物清单与国际服中文汉化。</p>
     <div class="guide-specs">
-      <span>版本 v1.16.0</span>
+      <span>版本 v1.17.0</span>
       <span>PoE 1 / PoE 2（国际服・国服腾讯服・台服）</span>
       <span>Edge / Chrome / Brave</span>
       <span>简中 / 繁中 / English</span>
@@ -151,11 +151,11 @@
     <div class="jump-rail" aria-label="重点章节快速导引">
       <span class="jump-rail-label">重点章节</span>
       <a href="#two-column"><span class="idx">03</span>宽屏双栏</a>
-      <a href="#similar-search"><span class="idx">04</span>找相似与 Pareto</a>
-      <a href="#live-search"><span class="idx">05</span>搜索主控台</a>
       <a href="#affix"><span class="idx">07</span>词缀与 T 阶</a>
-      <a href="#results"><span class="idx">08</span>结果强化</a>
-      <a href="#result-board"><span class="idx">09</span>结果区快筛与卖家</a>
+      <a href="#filter-shortcuts"><span class="idx">08</span>快捷筛选</a>
+      <a href="#smart-search"><span class="idx">09</span>智能搜索</a>
+      <a href="#result-board"><span class="idx">11</span>结果区快筛与卖家</a>
+      <a href="#market-analytics"><span class="idx">13</span>市集统计</a>
     </div>
   </div>
 </header>
@@ -164,7 +164,7 @@
   <nav class="toc" aria-label="本页目录">
     <div class="toc-head">
       <span>章节目录</span>
-      <span>15 节</span>
+      <span>18 节</span>
     </div>
     <div class="toc-progress" aria-hidden="true"><div class="toc-progress-bar" id="toc-progress-bar"></div></div>
     <ol>
@@ -175,14 +175,17 @@
       <li><a href="#live-search"><span class="num">05</span>线上搜索主控台</a></li>
       <li><a href="#stat-groups"><span class="num">06</span>常用词缀与预览</a></li>
       <li><a href="#affix"><span class="num">07</span>词缀筛选与 T 阶</a></li>
-      <li><a href="#results"><span class="num">08</span>搜索结果强化</a></li>
-      <li><a href="#result-board"><span class="num">09</span>搜索结果看板</a></li>
-      <li><a href="#pinned"><span class="num">10</span>置顶物品</a></li>
-      <li><a href="#pob"><span class="num">11</span>PoB 购物清单</a></li>
-      <li><a href="#bookmarks"><span class="num">12</span>书签与历史记录</a></li>
-      <li><a href="#translation"><span class="num">13</span>市集汉化与双语</a></li>
-      <li><a href="#settings"><span class="num">14</span>设置、主题与数据更新</a></li>
-      <li><a href="#faq"><span class="num">15</span>常见问题与社区</a></li>
+      <li><a href="#filter-shortcuts"><span class="num">08</span>快捷筛选</a></li>
+      <li><a href="#smart-search"><span class="num">09</span>智能搜索</a></li>
+      <li><a href="#results"><span class="num">10</span>搜索结果强化</a></li>
+      <li><a href="#result-board"><span class="num">11</span>搜索结果看板</a></li>
+      <li><a href="#pinned"><span class="num">12</span>置顶物品</a></li>
+      <li><a href="#market-analytics"><span class="num">13</span>市集统计</a></li>
+      <li><a href="#pob"><span class="num">14</span>PoB 购物清单</a></li>
+      <li><a href="#bookmarks"><span class="num">15</span>书签与历史记录</a></li>
+      <li><a href="#translation"><span class="num">16</span>市集汉化与双语</a></li>
+      <li><a href="#settings"><span class="num">17</span>设置、主题与数据更新</a></li>
+      <li><a href="#faq"><span class="num">18</span>常见问题与社区</a></li>
     </ol>
   </nav>
 
@@ -226,7 +229,7 @@
       <h2>第一次使用</h2>
       <ol class="steps">
         <li>打开 <a href="https://www.pathofexile.com/trade" target="_blank" rel="noopener noreferrer">官方交易网站 ↗</a>（国服腾讯服与台服同样支持），页面边缘会出现贴边微缩收合拉耳；鼠标滑过时会滑出 PoeXD 标志与箭头，点击即可展开侧边工作台，也可按住上下拖拽停靠高度。</li>
-        <li>首次安装展开侧边栏会自动开始页面导览，之后随时可在右侧工具栏底部的「工具与信息」重看导览；右侧垂直导航栏依次提供快速书签、搜索历史、常用词缀群组、PoB 购物清单、置顶物品、搜索结果看板、线上搜索主控台、工具与系统设置。</li>
+        <li>首次安装展开侧边栏会自动开始页面导览，之后随时可在右侧工具栏底部的「工具与信息」重看导览；右侧垂直导航栏依次提供快速书签、搜索历史、常用词缀群组、PoB 购物清单、置顶物品、搜索结果看板、线上搜索主控台、市集统计、工具与系统设置；窗口高度不够时，放不下的按钮会收进「更多功能」菜单。更新到新版本时会弹出新功能提示，可直接跳到对应的设置项。</li>
         <li>在交易页点击浏览器工具栏的 PoeXD 图标可直接切换展开／收合；各项侧边栏模块皆可在「系统设置 → 侧边栏模块」独立开关。</li>
       </ol>
       <figure class="shot shot-compact">
@@ -459,8 +462,65 @@
       </div>
     </section>
 
+    <section id="filter-shortcuts">
+      <span class="meta-code sec-num">08 · 快捷筛选</span>
+      <h2>快捷筛选</h2>
+      <p>官方搜索面板内多出一栏自定义快捷按钮，一键设置物品稀有度、物品等级、品质、已污染等非词缀栏位，不必再滚回筛选区找栏位。按快捷按钮等同手动修改该栏位：只改这一格、自动开启它所属的筛选群组，不会自动发起搜索。</p>
+      <ol class="steps">
+        <li><strong>移入选值</strong>：鼠标移到按钮上（或用键盘聚焦）展开快捷菜单。选项栏位直接点选；数值栏位先选「填入最小／填入最大／设为刚好」再点数字，也可在顶部输入区间后按「应用」，「清除此项」则清掉这一格。</li>
+        <li><strong>点击开关</strong>：已设置的按钮会显示当前的值（如「稀有」）。再点一下即关闭并记住刚才的值，下次点开时直接写回；没有记忆值时会写入默认值，没有默认值则展开菜单。右侧橡皮擦一次清除所有快捷筛选，左侧漏斗切换「只看已填属性」。</li>
+        <li><strong>自定义按钮</strong>：点齿轮打开「自定义快捷筛选」，可新增、移除、拖拽排序按钮，勾选鼠标移入时要显示的选项与顺序，点星号设为点击时的默认值，也能更换按钮图标或改成文字。PoE 1 与 PoE 2 分开保存，换赛季或服务器不用重设。</li>
+        <li><strong>位置与固定</strong>：可选择显示在搜索名称栏下方或搜索按钮栏上方；开启「固定显示」后，滚动筛选区时快捷栏会贴在画面顶端或底端。不需要时可在「系统设置 → 快捷筛选」整栏关闭。</li>
+      </ol>
+      <div class="view-switcher ledger-frame" data-view-switcher>
+        <div class="view-switcher-bar">
+          <div class="tab-strip" role="tablist" aria-label="切换快捷筛选视图">
+            <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="bar" data-src="../../assets/poexd/filter-shortcuts-bar.webp" data-alt="搜索按钮上方的快捷筛选栏：稀有度按钮已显示「稀有」，物品等级的快捷菜单展开，提供最小、最大输入框，填入最小、填入最大、设为刚好与 75 至 82 的数值" data-caption="快捷筛选栏：移入展开快捷菜单，数值栏位可选填入最小、最大或设为刚好"><span class="idx">01</span>快捷筛选栏</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="config" data-src="../../assets/poexd/filter-shortcuts-config.webp" data-alt="自定义快捷筛选窗口：左侧为 8 个快捷按钮清单，右侧编辑物品稀有度按钮的点击默认值与鼠标移入时显示的选项，顶部可切换显示位置与固定显示" data-caption="自定义快捷筛选：拖拽排序按钮，设置移入时的选项与点击默认值"><span class="idx">02</span>自定义快捷筛选</button>
+          </div>
+          <span class="meta-code">点击截图放大</span>
+        </div>
+        <div class="view-switcher-stage">
+          <button type="button" class="view-switcher-btn" data-vs-shot-btn data-lightbox-src="../../assets/poexd/filter-shortcuts-bar.webp" data-lightbox-alt="搜索按钮上方的快捷筛选栏：稀有度按钮已显示「稀有」，物品等级的快捷菜单展开，提供最小、最大输入框，填入最小、填入最大、设为刚好与 75 至 82 的数值" data-lightbox-caption="快捷筛选栏：移入展开快捷菜单，数值栏位可选填入最小、最大或设为刚好">
+            <img data-vs-img src="../../assets/poexd/filter-shortcuts-bar.webp" width="720" height="472" loading="lazy" alt="搜索按钮上方的快捷筛选栏：稀有度按钮已显示「稀有」，物品等级的快捷菜单展开，提供最小、最大输入框，填入最小、填入最大、设为刚好与 75 至 82 的数值">
+          </button>
+        </div>
+        <div class="view-switcher-cap"><span data-vs-cap>快捷筛选栏：移入展开快捷菜单，数值栏位可选填入最小、最大或设为刚好</span></div>
+      </div>
+      <div class="note"><p>快捷筛选只处理官方的非词缀栏位，不含词缀、伪属性、价格与卖家账号；常用的词缀组合请存成<a href="#stat-groups">常用词缀群组</a>。</p></div>
+    </section>
+
+    <section id="smart-search">
+      <span class="meta-code sec-num">09 · 智能搜索</span>
+      <h2>智能搜索</h2>
+      <p>官方的搜索下拉菜单（道具名称、新增数值过滤、新增属性组合）只认一整段连续的文字，输入「生命最大」或简写「火抗」都找不到。开启智能搜索后由 PoeXD 接手比对，分组、键盘上下选择与选取仍维持官方行为。词缀选择器也使用同一套比对。</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>比对级别</th><th>例子</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1. 连续命中</td><td><code>最大生命</code></td><td>整段文字连续出现，与官方相同。</td></tr>
+            <tr><td>2. 词序不同</td><td><code>生命 最大</code></td><td>以空格分开的每个词都出现即可，不论顺序。</td></tr>
+            <tr><td>3. 逐字比对</td><td><code>火抗</code>、<code>生命最大</code></td><td>每个汉字（与每个英文单词）都出现即可，不必加空格。</td></tr>
+            <tr><td>4. 拼音与注音</td><td><code>zdsm</code>、<code>zuidasm</code>、<code>zuidashengming</code></td><td>只有输入全是英文字母时才会比对。每个字可输入完整拼音或声母，可混用、免声调，<code>ü</code> 输入为 <code>v</code>，多音字任一读音都算；在英文键盘上按出的注音按键（大千排列）也找得到。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="shot shot-compact">
+        <button type="button" class="shot-btn" data-lightbox-src="../../assets/poexd/smart-search-pinyin.webp" data-lightbox-alt="官方新增数值过滤输入 ZDSM，下拉菜单列出伪属性与随机属性中含「最大生命」的词缀，命中文字以金色标示" data-lightbox-caption="智能搜索：输入拼音声母 zdsm 即可找到「最大生命」相关词缀">
+          <img src="../../assets/poexd/smart-search-pinyin.webp" width="650" height="380" loading="lazy" alt="官方新增数值过滤输入 ZDSM，下拉菜单列出伪属性与随机属性中含「最大生命」的词缀，命中文字以金色标示">
+        </button>
+        <figcaption><span>输入拼音声母 <code>zdsm</code> 找到「最大生命」</span><span class="shot-zoom-hint">点击放大</span></figcaption>
+      </figure>
+      <ul>
+        <li>由严到宽逐级尝试，整个菜单只显示第一个有结果的级别；结果维持官方排序，命中的文字会标示出来。想看到更宽松的结果，可以自行加空格，或改用 <code>~</code> 开头。</li>
+        <li>以 <code>~</code> 开头的输入按官方规则处理（以空格分词、每个词都要出现）。</li>
+        <li>在「系统设置 → 搜索表单与快捷键」开关「智能搜索」，默认开启；关闭后完全回到官方行为。</li>
+      </ul>
+      <div class="note"><p>国服（腾讯服）官网的下拉菜单组件版本不同，目前无法接手比对，开启智能搜索时会改为自动在输入前补上 <code>~</code>。想用拼音搜索，可在国际服把市集汉化设为简体中文，或在词缀选择器中使用。</p></div>
+    </section>
+
     <section id="results">
-      <span class="meta-code sec-num">08 · 搜索结果强化</span>
+      <span class="meta-code sec-num">10 · 搜索结果强化</span>
       <h2>搜索结果强化</h2>
       <div class="table-wrap">
         <table>
@@ -472,6 +532,7 @@
             <tr><td>悬停对齐与词缀快筛</td><td>鼠标移到词缀时显示横向对齐指引与浮动词缀名称（不遮挡点击），右侧出现「<code>+和</code>／<code>-不</code>」按钮快速带入筛选（不自动重搜）。</td></tr>
             <tr><td>左上角快捷栏</td><td>滑过结果卡片左侧显示置顶、<code>相似</code>（找相似）、<code>PoB</code>（复制英文物品文字，国／台服自动转英文）与 <code>DB</code>（打开 PoEDB）。</td></tr>
             <tr><td>符文覆写与排序工具栏（PoE 2）</td><td>内嵌于结果数栏左侧（<code>20%物</code>／<code>20%防</code>／<code>排序</code>），试算含高阶元素符文在内的覆写 DPS／防御数值、记忆符文选择，并支持按试算结果排序与排序横幅提示。</td></tr>
+            <tr><td>数值栏位防误触</td><td>可在「系统设置 → 搜索表单与快捷键」开启「滚轮不改变数值栏位」，避免滚动页面时误改词缀最小／最大值（Firefox 默认即如此）。</td></tr>
           </tbody>
         </table>
       </div>
@@ -504,17 +565,17 @@
             <span class="tour-item-desc">移至词缀行显示横向对齐指引，右侧直接点击 +和 或 -不 带入筛选器。</span>
           </button>
           <button type="button" class="tour-item" data-num="04" data-label="poe.ninja 汇率换算" data-rect="19.6,41.2,6.8,5.4" aria-pressed="false">
-            <span class="tour-item-head"><span class="tour-item-num">04</span>poe.ninja 汇率换算</span>
-            <span class="tour-item-desc">在标价旁直接折算混沌石或神圣石等值，并支持按换算价排序（仅国际服）。</span>
+            <span class="tour-item-head"><span class="tour-item-num">04</span>汇率换算</span>
+            <span class="tour-item-desc">在标价旁直接折算等值通货并支持按换算价排序（国际服用 poe.ninja，台服用官方通货交易所）。</span>
           </button>
         </div>
       </div>
     </section>
 
     <section id="result-board">
-      <span class="meta-code sec-num">09 · 搜索结果看板</span>
+      <span class="meta-code sec-num">11 · 搜索结果看板</span>
       <h2>搜索结果看板与结果区快筛</h2>
-      <p>除了在侧边栏集中整理本次搜索结果，v1.16.0 更将「<strong>二次筛选</strong>」与「<strong>卖家 ≥ 2</strong>」直接内嵌于官方结果数栏右侧，免开侧边栏即可实时筛选官方结果列、切换多件直购卖家并按仓库分组一键前往藏身处（两端筛选状态实时互通）。</p>
+      <p>除了在侧边栏集中整理本次搜索结果，v1.16.0 起「<strong>二次筛选</strong>」与「<strong>卖家 ≥ 2</strong>」直接内嵌于官方结果数栏右侧，免开侧边栏即可实时筛选官方结果列、切换多件直购卖家并按仓库分组一键前往藏身处（两端筛选状态实时互通）。</p>
 
       <h3>官方结果区：二次筛选与多件卖家工作带</h3>
       <ol class="steps">
@@ -615,7 +676,7 @@
     </section>
 
     <section id="pinned">
-      <span class="meta-code sec-num">10 · 置顶物品</span>
+      <span class="meta-code sec-num">12 · 置顶物品</span>
       <h2>置顶物品</h2>
       <div class="split-doc">
         <div>
@@ -635,8 +696,55 @@
       </div>
     </section>
 
+    <section id="market-analytics">
+      <span class="meta-code sec-num">13 · 市集统计</span>
+      <h2>市集统计</h2>
+      <p>官方「交易记录」页只保留最近约 100 笔售出，更早的会消失，也没有统计与汇率换算。市集统计会把你自己的售出记录保存在浏览器本地，在独立的插件页面长期查看营收、成交价与词缀数值；没有打开官方标签页或官网维护时也能看。</p>
+
+      <h3>采集与同步</h3>
+      <ol class="steps">
+        <li><strong>打开交易记录页就会采集</strong>：浏览官方 <code>/trade/history</code>（PoE 2 为 <code>/trade2/history</code>）时自动保存，页面上方的同步栏会显示已保存笔数与「打开市集统计」。</li>
+        <li><strong>后台自动同步</strong>：只要有已登录的官方交易标签页开着，PoeXD 会通过该标签页每 30 分钟同步一次当前赛季；间隔可在市集统计右上角齿轮的「同步与数据」调整或关闭自动同步。</li>
+        <li><strong>保留查询额度给你</strong>：官方交易记录的查询额度很严（每个账号每分钟 5 次、每 10 分钟 10 次、每 3 小时 15 次），且与你自己打开交易记录页共用。3 小时额度剩 5 次时自动同步会暂停；右上角「立即同步」只要每条限制都还有次数就能按，标题栏会显示当前剩余额度。</li>
+        <li><strong>入口</strong>：侧边栏导航栏的「市集统计」按钮、浏览器工具栏的 PoeXD 弹窗，或交易记录页的同步栏。</li>
+      </ol>
+
+      <h3>营收与售出记录</h3>
+      <ul>
+        <li>按游戏版本与服务器、赛季（同赛季的多个账号可合并查看）与时间范围（7／30／90 天、全部或自定义）显示总营收、成交笔数、中位数、平均与最高单笔，并以日或周绘制营收图；总营收下方会列出实际收到的各种通货数量。</li>
+        <li>只用<strong>售出当时的汇率</strong>换算：台服自动回填官方通货交易所的每日汇率；国际服在售出 24 小时内采集的记录会锁定当时的 <code>poe.ninja</code> 汇率，更早的记录需在「同步与数据 → 国际服历史汇率」授权后才会回填。没有当时汇率的记录只显示实收通货，不会拿今天的汇率估算。</li>
+        <li>售出记录表可搜索物品、底材或词缀，按通货筛选并导出 CSV；滑过物品显示官方样式的物品卡，点击可固定物品卡。右侧营收排行可切换全部、传奇与底材。</li>
+      </ul>
+      <div class="view-switcher ledger-frame" data-view-switcher>
+        <div class="view-switcher-bar">
+          <div class="tab-strip" role="tablist" aria-label="切换市集统计视图">
+            <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="overview" data-src="../../assets/poexd/market-analytics-overview.webp" data-alt="市集统计售出记录页：上方为总营收、成交笔数、中位数、平均与最高单笔，中间为每日营收柱状图，下方左侧为售出记录表，右侧为营收排行" data-caption="市集统计：营收摘要、每日营收图、售出记录表与营收排行"><span class="idx">01</span>营收总览</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="detail" data-src="../../assets/poexd/market-analytics-detail.webp" data-alt="传奇护身符的单一物品详细视图：上方为售价走势散点图，中间为命中值与售价的散点图，右侧为各词缀的数值筛选，下方为每笔售出的词缀数值与百分比" data-caption="单一物品详细视图：售价走势、词缀数值与售价、数值筛选与逐笔词缀数值"><span class="idx">02</span>单一物品视图</button>
+          </div>
+          <span class="meta-code">点击截图放大</span>
+        </div>
+        <div class="view-switcher-stage">
+          <button type="button" class="view-switcher-btn" data-vs-shot-btn data-lightbox-src="../../assets/poexd/market-analytics-overview.webp" data-lightbox-alt="市集统计售出记录页：上方为总营收、成交笔数、中位数、平均与最高单笔，中间为每日营收柱状图，下方左侧为售出记录表，右侧为营收排行" data-lightbox-caption="市集统计：营收摘要、每日营收图、售出记录表与营收排行">
+            <img data-vs-img src="../../assets/poexd/market-analytics-overview.webp" width="1322" height="1088" loading="lazy" alt="市集统计售出记录页：上方为总营收、成交笔数、中位数、平均与最高单笔，中间为每日营收柱状图，下方左侧为售出记录表，右侧为营收排行">
+          </button>
+        </div>
+        <div class="view-switcher-cap"><span data-vs-cap>市集统计：营收摘要、每日营收图、售出记录表与营收排行</span></div>
+      </div>
+
+      <h3>单一物品详细视图</h3>
+      <ul>
+        <li>点营收排行中的传奇或底材，就会换成这件物品的详细视图：售价走势（按所选词缀的数值上色）、词缀数值与售价的散点图，以及每一笔售出的词缀数值表。</li>
+        <li>右侧「数值筛选」以实际词缀数值的上下限过滤，统计会随之重算。稀有装备按数值推估词缀 T 阶并提供各阶的快速范围；传奇装备显示词缀数值在范围内的百分比（0% 为最低、100% 为最高），污染后多出的瓦尔词缀会另外标示。</li>
+        <li>账本里只有你自己的成交（没有上架时间、买家或其他卖家的价格），所以详细视图只呈现实际售出，不推估行情或溢价。</li>
+      </ul>
+
+      <h3>数据管理</h3>
+      <p>「同步与数据」的「已存数据」按赛季与账号列出笔数与容量（MB），可逐个账号或整个赛季删除。市集统计有自己的备份文件，与一般设置备份分开；在「系统设置 → 侧边栏模块」关闭市集统计后会停止采集与同步，已保存的记录会保留。</p>
+      <div class="note"><p>售出记录只保存在你的浏览器本地，不会上传。同步只使用你自己的登录状态，通过已打开的官方交易标签页读取你的交易记录。</p></div>
+    </section>
+
     <section id="pob">
-      <span class="meta-code sec-num">11 · PoB 购物清单</span>
+      <span class="meta-code sec-num">14 · PoB 购物清单</span>
       <h2>PoB 购物清单</h2>
       <ol class="steps">
         <li>打开「PoB 购物清单」，粘贴 <span class="nowrap">Path of Building</span> 导出代码，或 <code>poe.ninja</code>、<code>pobb.in</code>、<code>pastebin</code> 分享网址，导入时可自定义名称（默认自动以主技能与升华命名）。</li>
@@ -663,10 +771,10 @@
     </section>
 
     <section id="bookmarks">
-      <span class="meta-code sec-num">12 · 书签与历史记录</span>
+      <span class="meta-code sec-num">15 · 书签与历史记录</span>
       <h2>书签与历史记录</h2>
       <ul>
-        <li><strong>树状书签文件夹</strong>：支持多层文件夹收纳、自定义游戏图标与颜色、拖拽排序与自定义封面；书签会自动套用当前的服务器与赛季，换赛季无需重建，且支持与 TFT Trade Extension 双向导入导出（附差异预览）。</li>
+        <li><strong>树状书签文件夹</strong>：支持多层文件夹收纳、自定义游戏图标与颜色、拖拽排序与自定义封面；书签会自动套用当前的服务器与赛季，换赛季无需重建。导入时除了 PoeXD 分享码与备份文件，也能自动识别浏览器书签 HTML、TFT Trade Extension 等工具导出的 JSON 或网址清单，并在差异预览中显示文件夹的图标与颜色。</li>
         <li><strong>新版搜索历史</strong>：每次送出的搜索都会按日期（今天／昨天）自动分组记录，显示物品缩略图、筛选条件摘要与已加书签标记，方便快速回溯或一键转存书签。</li>
       </ul>
       <div class="note"><p>书签文件夹同时也是「线上搜索主控台」的分组单位；按开荒、毕业装或策略分类建好文件夹后，就能直接批量启停整组实时搜索。</p></div>
@@ -689,7 +797,7 @@
     </section>
 
     <section id="translation">
-      <span class="meta-code sec-num">13 · 市集汉化与双语显示</span>
+      <span class="meta-code sec-num">16 · 市集汉化与双语显示</span>
       <h2>市集汉化与双语显示</h2>
       <p>将国际服英文交易网站的界面、筛选下拉菜单、提示消息与搜索结果转换为中文。只改变画面呈现，不会改动实际发送的查询参数。</p>
       <ol class="steps">
@@ -706,13 +814,13 @@
     </section>
 
     <section id="settings">
-      <span class="meta-code sec-num">14 · 设置、外观主题与游戏数据更新</span>
+      <span class="meta-code sec-num">17 · 设置、外观主题与游戏数据更新</span>
       <h2>设置、外观主题与游戏数据更新</h2>
       <ul>
         <li><strong>游戏数据实时更新（Data Update）</strong>：在「语言与市集汉化」区块显示 PoE 1／PoE 2 当前使用的数据来源与版本号，在游戏改版后自动获取最新词缀与 T 阶数据（支持「立即检查」与随时关闭改回内置数据），免等扩展商店审核。</li>
         <li><strong>12 款官方市集风格主题与 4 色自定义</strong>：所有主题统一采用与官方交易网站协调的直角设计，内置 8 款深色与 4 款浅色主题（默认为暖炭金「默认」）；展开「自定义配色」调整背景、文字、主色、危险色 4 个核心色即可自动推算整套色阶，并支持复制／导入 JSON 分享配色。</li>
-        <li><strong>布局缩放、紧凑模式与模块开关</strong>：拖拽侧边栏内缘可调整宽度，并支持左右侧切换、界面缩放比例、使用紧凑界面，以及「侧边栏模块」单独开关与设置备份还原。</li>
-        <li><strong>模糊搜索与快捷键</strong>：支持自动补 <code>~</code> 模糊搜索、自定义聚焦／清除快捷键（<kbd>Backspace</kbd> 清除、<kbd>Esc</kbd> 取消）与标签页标题自动显示搜索道具名称。</li>
+        <li><strong>布局缩放、紧凑模式与模块开关</strong>：拖拽侧边栏内缘可调整宽度，并支持左右侧切换、界面缩放比例、使用紧凑界面，以及「侧边栏模块」单独开关与设置备份还原；关闭搜索历史或市集统计模块时，后台记录与同步也会一并停止。</li>
+        <li><strong>智能搜索与快捷键</strong>：「搜索表单与快捷键」可开关<a href="#smart-search">智能搜索</a>、「滚轮不改变数值栏位」、自定义聚焦／清除快捷键（<kbd>Backspace</kbd> 清除、<kbd>Esc</kbd> 取消）与标签页标题自动显示搜索道具名称；<a href="#filter-shortcuts">快捷筛选</a>栏也有自己的设置区块。</li>
       </ul>
 
       <div class="view-switcher ledger-frame" data-view-switcher>
@@ -733,12 +841,12 @@
     </section>
 
     <section id="faq">
-      <span class="meta-code sec-num">15 · 常见问题与社区</span>
+      <span class="meta-code sec-num">18 · 常见问题与社区</span>
       <h2>常见问题与社区</h2>
       <div class="faq-list">
         <details class="faq">
           <summary>我的个人数据会被上传吗？</summary>
-          <div><p>不会。书签、词缀群组、置顶物品、PoB 清单与设置全部保存在你的浏览器本地，没有账号系统或任何追踪脚本。仅「游戏数据更新」默认会向 Cloudflare Workers 与 GitHub Pages 下载公开游戏词缀文件，若不需要可在设置随时关闭。详见 <a href="https://github.com/yehshune/PoeXD-Extension/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">隐私权政策 ↗</a>。</p></div>
+          <div><p>不会。书签、词缀群组、置顶物品、PoB 清单、市集统计的售出记录与设置全部保存在你的浏览器本地，没有账号系统或任何追踪脚本。市集统计只使用你自己的登录状态，通过已打开的官方交易标签页读取你的交易记录。仅「游戏数据更新」默认会向 Cloudflare Workers 与 GitHub Pages 下载公开游戏词缀文件，若不需要可在设置随时关闭。详见 <a href="https://github.com/yehshune/PoeXD-Extension/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">隐私权政策 ↗</a>。</p></div>
         </details>
         <details class="faq">
           <summary>为什么价格换算没有出现？</summary>
