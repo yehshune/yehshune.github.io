@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PoeXD Extension v1.15.0 使用教學 — yehshune</title>
-<meta name="description" content="PoeXD Extension v1.15.0 完整使用教學：安裝、寬螢幕雙欄版面、找相似估價與 Pareto 成本分析、線上搜尋主控台、詞綴標籤篩選與 T 階、搜尋結果強化與看板、釘選物品、PoB 購物清單、書籤歷史、市集漢化、12 款官方市集主題與遊戲資料更新。">
+<title>PoeXD Extension v1.17.0 使用教學 — yehshune</title>
+<meta name="description" content="PoeXD Extension v1.17.0 完整使用教學：安裝、寬螢幕雙欄版面、找相似估價與 Pareto 成本分析、線上搜尋主控台、詞綴標籤篩選與 T 階、快捷篩選、智慧搜尋（拼音／注音）、搜尋結果強化與看板、市集統計售出紀錄、釘選物品、PoB 購物清單、書籤歷史、市集漢化、12 款官方市集主題與遊戲資料更新。">
 <link rel="canonical" href="https://yehshune.github.io/poexd/">
 <link rel="alternate" hreflang="zh-Hant-TW" href="https://yehshune.github.io/poexd/">
 <link rel="alternate" hreflang="zh-Hans-CN" href="https://yehshune.github.io/poexd/zh-cn/">
@@ -14,11 +14,11 @@
 <meta property="og:url" content="https://yehshune.github.io/poexd/">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:locale:alternate" content="zh_CN">
-<meta property="og:title" content="PoeXD Extension v1.15.0 使用教學">
+<meta property="og:title" content="PoeXD Extension v1.17.0 使用教學">
 <meta property="og:description" content="Path of Exile 1 &amp; 2 官方交易市集輔助擴充套件的完整使用說明">
 <meta property="og:image" content="https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PoeXD Extension v1.15.0 使用教學 — yehshune">
+<meta name="twitter:title" content="PoeXD Extension v1.17.0 使用教學 — yehshune">
 <meta name="twitter:description" content="Path of Exile 1 &amp; 2 官方交易市集輔助擴充套件的完整使用說明">
 <meta name="twitter:image" content="https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png">
 <link rel="icon" href="../assets/poexd/logo-300x300.png">
@@ -31,13 +31,13 @@
     {
       "@type": "SoftwareApplication",
       "name": "PoeXD Extension",
-      "softwareVersion": "1.15.0",
+      "softwareVersion": "1.17.0",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Chrome, Edge, Brave",
       "inLanguage": "zh-Hant-TW",
       "url": "https://yehshune.github.io/poexd/",
       "image": "https://yehshune.github.io/assets/poexd/promo-marquee-1400x560.png",
-      "description": "PoeXD 會在《流亡黯道》PoE 1／PoE 2 官方交易市集旁加上可收合側邊工具列，提供寬螢幕雙欄版面、找相似估價、線上搜尋主控台、詞綴篩選與 T 階、搜尋結果看板、釘選物品、PoB 購物清單、遊戲資料更新與國際服市集漢化。",
+      "description": "PoeXD 會在《流亡黯道》PoE 1／PoE 2 官方交易市集旁加上可收合側邊工具列，提供寬螢幕雙欄版面、找相似估價、線上搜尋主控台、詞綴篩選與 T 階、快捷篩選與智慧搜尋、搜尋結果看板、釘選物品、市集統計、PoB 購物清單、遊戲資料更新與國際服市集漢化。",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -57,7 +57,7 @@
           "name": "我的資料會被上傳嗎？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "不會。所有個人資料（書籤、詞綴群組、釘選物品、PoB 清單與設定）都只存在本機瀏覽器，沒有分析或追蹤程式碼。僅「遊戲資料更新」預設會向公開靜態端點（Cloudflare Workers 與 GitHub Pages）下載公開詞綴資料，可隨時於設定關閉。"
+            "text": "不會。所有個人資料（書籤、詞綴群組、釘選物品、PoB 清單、市集統計的售出紀錄與設定）都只存在本機瀏覽器，沒有分析或追蹤程式碼。僅「遊戲資料更新」預設會向公開靜態端點（Cloudflare Workers 與 GitHub Pages）下載公開詞綴資料，可隨時於設定關閉。"
           }
         },
         {
@@ -65,7 +65,7 @@
           "name": "為什麼價格換算沒有出現？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "價格資料來自 poe.ninja，只提供國際服；台服與騰訊服目前不支援價格換算。"
+            "text": "國際服的匯率來自 poe.ninja，台服的匯率來自官方通貨交易所；騰訊服目前沒有可用的匯率來源，因此不支援價格換算。"
           }
         },
         {
@@ -122,7 +122,7 @@
 
 <header class="guide-hero">
   <div class="wrap">
-    <p class="crumb"><a href="../">首頁</a> / <a href="../#works">作品</a> / PoeXD Extension v1.15.0</p>
+    <p class="crumb"><a href="../">首頁</a> / <a href="../#works">作品</a> / PoeXD Extension v1.17.0</p>
     <div class="guide-title-row">
       <div class="guide-logo" aria-hidden="true">
         <svg viewBox="0 0 512 512" fill="none">
@@ -138,9 +138,9 @@
       </div>
       <h1>PoeXD Extension 使用教學</h1>
     </div>
-    <p class="lead">PoeXD 會在《流亡黯道》<span class="nowrap">PoE 1／PoE 2</span> 官方交易市集旁加上可收合的側邊工作台，提供寬螢幕雙欄版面、找相似估價與加工試算、集中即時搜尋、詞綴標籤與 T 階、PoB 購物清單與國際服中文漢化。</p>
+    <p class="lead">PoeXD 會在《流亡黯道》<span class="nowrap">PoE 1／PoE 2</span> 官方交易市集旁加上可收合的側邊工作台，提供寬螢幕雙欄版面、找相似估價與加工試算、集中即時搜尋、詞綴標籤與 T 階、快捷篩選與智慧搜尋、市集統計、PoB 購物清單與國際服中文漢化。</p>
     <div class="guide-specs">
-      <span>版本：v1.15.0</span>
+      <span>版本：v1.17.0</span>
       <span>支援：PoE 1 / PoE 2（國際服・台服・騰訊服）</span>
       <span>瀏覽器：Chrome / Edge / Brave</span>
       <span>介面：繁中 / 簡中 / English</span>
@@ -153,21 +153,21 @@
     </div>
 
     <div class="quick-jump" aria-label="重點章節快速導引">
-      <a href="#two-column">
-        <span class="meta-code">03 · v1.15 新增</span>
-        <strong>寬螢幕雙欄版面</strong>
+      <a href="#filter-shortcuts">
+        <span class="meta-code">08 · v1.17 新增</span>
+        <strong>快捷篩選列</strong>
       </a>
-      <a href="#similar-search">
-        <span class="meta-code">04 · v1.15 新增</span>
-        <strong>找相似與 Pareto 分析</strong>
+      <a href="#smart-search">
+        <span class="meta-code">09 · v1.17 新增</span>
+        <strong>智慧搜尋與拼音注音</strong>
       </a>
-      <a href="#affix">
-        <span class="meta-code">07 · 詞綴升級</span>
-        <strong>詞綴標籤、互斥與 T 階</strong>
+      <a href="#market-analytics">
+        <span class="meta-code">13 · v1.17 新增</span>
+        <strong>市集統計售出紀錄</strong>
       </a>
-      <a href="#settings">
-        <span class="meta-code">14 · 外觀與資料</span>
-        <strong>12 款主題與資料更新</strong>
+      <a href="#result-board">
+        <span class="meta-code">11 · 看板升級</span>
+        <strong>二次篩選與分倉前往</strong>
       </a>
     </div>
   </div>
@@ -177,7 +177,7 @@
   <nav class="toc" aria-label="本頁目錄">
     <div class="toc-head">
       <span>章節目錄</span>
-      <span>15 節</span>
+      <span>18 節</span>
     </div>
     <div class="toc-progress" aria-hidden="true"><div class="toc-progress-bar" id="toc-progress-bar"></div></div>
     <ol>
@@ -188,14 +188,17 @@
       <li><a href="#live-search"><span class="num">05</span>線上搜尋主控台</a></li>
       <li><a href="#stat-groups"><span class="num">06</span>常用詞綴與預覽</a></li>
       <li><a href="#affix"><span class="num">07</span>詞綴篩選與 T 階</a></li>
-      <li><a href="#results"><span class="num">08</span>搜尋結果強化</a></li>
-      <li><a href="#result-board"><span class="num">09</span>搜尋結果看板</a></li>
-      <li><a href="#pinned"><span class="num">10</span>釘選物品</a></li>
-      <li><a href="#pob"><span class="num">11</span>PoB 購物清單</a></li>
-      <li><a href="#bookmarks"><span class="num">12</span>書籤與歷史紀錄</a></li>
-      <li><a href="#translation"><span class="num">13</span>市集漢化與雙語</a></li>
-      <li><a href="#settings"><span class="num">14</span>設定、主題與資料更新</a></li>
-      <li><a href="#faq"><span class="num">15</span>常見問題與社群</a></li>
+      <li><a href="#filter-shortcuts"><span class="num">08</span>快捷篩選</a></li>
+      <li><a href="#smart-search"><span class="num">09</span>智慧搜尋</a></li>
+      <li><a href="#results"><span class="num">10</span>搜尋結果強化</a></li>
+      <li><a href="#result-board"><span class="num">11</span>搜尋結果看板</a></li>
+      <li><a href="#pinned"><span class="num">12</span>釘選物品</a></li>
+      <li><a href="#market-analytics"><span class="num">13</span>市集統計</a></li>
+      <li><a href="#pob"><span class="num">14</span>PoB 購物清單</a></li>
+      <li><a href="#bookmarks"><span class="num">15</span>書籤與歷史紀錄</a></li>
+      <li><a href="#translation"><span class="num">16</span>市集漢化與雙語</a></li>
+      <li><a href="#settings"><span class="num">17</span>設定、主題與資料更新</a></li>
+      <li><a href="#faq"><span class="num">18</span>常見問題與社群</a></li>
     </ol>
   </nav>
 
@@ -239,7 +242,7 @@
       <h2>第一次使用</h2>
       <ol class="steps">
         <li>開啟 <a href="https://www.pathofexile.com/trade" target="_blank" rel="noopener noreferrer">官方交易網站 ↗</a>（台服與騰訊服同樣支援），頁面邊緣會出現貼邊微縮收合拉耳；滑過時會滑出 PoeXD 標誌與箭頭，點擊即可展開側邊工作台，也可按住上下拖曳停靠高度。</li>
-        <li>首次安裝展開側邊欄會自動開始頁面導覽，之後隨時可在右側工具列底部的「工具與資訊」重看導覽；右側垂直導覽列依序提供快速書籤、搜尋歷史、常用詞綴群組、PoB 購物清單、釘選物品、搜尋結果看板、線上搜尋主控台、工具與系統設定。</li>
+        <li>首次安裝展開側邊欄會自動開始頁面導覽，之後隨時可在右側工具列底部的「工具與資訊」重看導覽；右側垂直導覽列依序提供快速書籤、搜尋歷史、常用詞綴群組、PoB 購物清單、釘選物品、搜尋結果看板、線上搜尋主控台、市集統計、工具與系統設定；視窗高度不夠時，放不下的按鈕會收進「更多功能」選單。更新到新版本時會跳出新功能提示，可直接跳到對應的設定列。</li>
         <li>在交易頁點擊瀏覽器工具列的 PoeXD 圖示可直接切換展開／收合；各項側邊欄模組皆可在「系統設定 → 側邊欄模組」獨立開關。</li>
       </ol>
       <figure class="shot shot-compact">
@@ -367,19 +370,76 @@
       </div>
     </section>
 
+    <section id="filter-shortcuts">
+      <span class="meta-code sec-num">08 · 快捷篩選</span>
+      <h2>快捷篩選</h2>
+      <p>官方搜尋面板內多一列自訂快捷按鈕，一鍵設定物品稀有度、物品等級、品質、已汙染等非詞綴欄位，不必再捲回篩選區找欄位。按快捷按鈕等同手動修改該欄位：只改這一格、自動開啟它所屬的篩選群組，不會自動送出搜尋。</p>
+      <ol class="steps">
+        <li><strong>移入選值</strong>：滑鼠移到按鈕上（或用鍵盤聚焦）展開快捷選單。選項欄位直接點選；數值欄位先選「填入最小／填入最大／設為剛好」再點數字，也可在頂端輸入區間後按「套用」，「清除此項」則清掉這一格。</li>
+        <li><strong>點擊開關</strong>：已設定的按鈕會顯示目前的值（如「稀有」）。再點一下即關閉並記住剛才的值，下次點開時直接寫回；沒有記憶值時會寫入預設值，沒有預設值則展開選單。右側橡皮擦一次清除所有快捷篩選，左側漏斗切換「只看已填屬性」。</li>
+        <li><strong>自訂按鈕</strong>：點齒輪開啟「自訂快捷篩選」，可新增、移除、拖曳排序按鈕，勾選滑鼠移入時要顯示的選項與順序，點星號設為點擊時的預設值，也能更換按鈕圖示或改成文字。PoE 1 與 PoE 2 分開儲存，換聯盟或伺服器不用重設。</li>
+        <li><strong>位置與固定</strong>：可選擇顯示在搜尋名稱列下方或搜尋按鈕列上方；開啟「固定顯示」後，捲動篩選區時快捷列會貼在畫面頂端或底端。不需要時可在「系統設定 → 快捷篩選」整列關閉。</li>
+      </ol>
+      <div class="shot-pair is-landscape">
+        <figure class="shot">
+          <button type="button" class="shot-btn" data-lightbox-src="../assets/poexd/filter-shortcuts-bar.webp" data-lightbox-alt="搜尋按鈕上方的快捷篩選列：稀有度按鈕已顯示「稀有」，物品等級的快捷選單展開，提供最小、最大輸入框，填入最小、填入最大、設為剛好與 75 至 82 的數值" data-lightbox-caption="快捷篩選列：移入展開快捷選單，數值欄位可選填入最小、最大或設為剛好">
+            <img src="../assets/poexd/filter-shortcuts-bar.webp" width="720" height="472" loading="lazy" alt="搜尋按鈕上方的快捷篩選列：稀有度按鈕已顯示「稀有」，物品等級的快捷選單展開，提供最小、最大輸入框，填入最小、填入最大、設為剛好與 75 至 82 的數值">
+          </button>
+          <figcaption><span>快捷篩選列：移入展開選單，點數值直接填入</span><span class="shot-zoom-hint">點擊放大</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <button type="button" class="shot-btn" data-lightbox-src="../assets/poexd/filter-shortcuts-config.webp" data-lightbox-alt="自訂快捷篩選視窗：左側為 8 個快捷按鈕清單，右側編輯物品稀有度按鈕的點擊預設值與滑鼠移入時顯示的選項，頂端可切換顯示位置與固定顯示" data-lightbox-caption="自訂快捷篩選：拖曳排序按鈕，設定移入時的選項與點擊預設值">
+            <img src="../assets/poexd/filter-shortcuts-config.webp" width="924" height="684" loading="lazy" alt="自訂快捷篩選視窗：左側為 8 個快捷按鈕清單，右側編輯物品稀有度按鈕的點擊預設值與滑鼠移入時顯示的選項，頂端可切換顯示位置與固定顯示">
+          </button>
+          <figcaption><span>自訂快捷篩選：選項、順序、預設值與顯示位置</span><span class="shot-zoom-hint">點擊放大</span></figcaption>
+        </figure>
+      </div>
+      <div class="note"><p>快捷篩選只處理官方的非詞綴欄位，不含詞綴、偽屬性、價格與賣家帳號；常用的詞綴組合請存成<a href="#stat-groups">常用詞綴群組</a>。</p></div>
+    </section>
+
+    <section id="smart-search">
+      <span class="meta-code sec-num">09 · 智慧搜尋</span>
+      <h2>智慧搜尋</h2>
+      <p>官方的搜尋下拉選單（道具名稱、新增數值過濾、新增屬性組合）只認一整段連續的文字，打「生命最大」或簡寫「火抗」都找不到。開啟智慧搜尋後由 PoeXD 接手比對，分組、鍵盤上下選擇與選取仍維持官方行為。詞綴選擇器也使用同一套比對。</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>比對級別</th><th>例子</th><th>說明</th></tr></thead>
+          <tbody>
+            <tr><td>1. 連續命中</td><td><code>最大生命</code></td><td>整段文字連續出現，與官方相同。</td></tr>
+            <tr><td>2. 詞序不同</td><td><code>生命 最大</code></td><td>以空格分開的每個詞都出現即可，不論順序。</td></tr>
+            <tr><td>3. 逐字比對</td><td><code>火抗</code>、<code>生命最大</code></td><td>每個中文字（與每個英文單字）都出現即可，不必加空格。</td></tr>
+            <tr><td>4. 拼音與注音</td><td><code>zdsm</code>、<code>zuidasm</code>、<code>zuidashengming</code></td><td>只有輸入全是英文字母時才會比對。每個字可打完整拼音或聲母，可混用、免聲調，<code>ü</code> 打成 <code>v</code>，破音字任一讀音都算；忘了切輸入法、在英文鍵盤上打出的注音按鍵（大千排列）也找得到。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="shot shot-compact">
+        <button type="button" class="shot-btn" data-lightbox-src="../assets/poexd/smart-search-pinyin.webp" data-lightbox-alt="官方新增數值過濾輸入 ZDSM，下拉選單列出偽屬性與隨機屬性中含「最大生命」的詞綴，命中文字以金色標示" data-lightbox-caption="智慧搜尋：輸入拼音聲母 zdsm 即可找到「最大生命」相關詞綴">
+          <img src="../assets/poexd/smart-search-pinyin.webp" width="650" height="380" loading="lazy" alt="官方新增數值過濾輸入 ZDSM，下拉選單列出偽屬性與隨機屬性中含「最大生命」的詞綴，命中文字以金色標示">
+        </button>
+        <figcaption><span>輸入拼音聲母 <code>zdsm</code> 找到「最大生命」</span><span class="shot-zoom-hint">點擊放大</span></figcaption>
+      </figure>
+      <ul>
+        <li>由嚴到寬逐級嘗試，整個選單只顯示第一個有結果的級別；結果維持官方排序，命中的文字會標示出來。想看到更寬鬆的結果，可以自行加空格，或改用 <code>~</code> 開頭。</li>
+        <li>以 <code>~</code> 開頭的輸入照官方規則處理（以空格分詞、每個詞都要出現）。</li>
+        <li>在「系統設定 → 搜尋表單與快捷鍵」開關「智慧搜尋」，預設開啟；關閉後完全回到官方行為。</li>
+      </ul>
+      <div class="note"><p>騰訊服官網的下拉選單元件版本不同，目前無法接手比對，開啟智慧搜尋時會改為自動在輸入前補上 <code>~</code>。簡體中文玩家可在國際服把市集漢化設為簡體中文，或在詞綴選擇器中使用拼音搜尋。</p></div>
+    </section>
+
     <section id="results">
-      <span class="meta-code sec-num">08 · 搜尋結果強化</span>
+      <span class="meta-code sec-num">10 · 搜尋結果強化</span>
       <h2>搜尋結果強化</h2>
       <div class="table-wrap">
         <table>
           <thead><tr><th>功能</th><th>說明</th></tr></thead>
           <tbody>
-            <tr><td>價格換算與排序</td><td>依 <code>poe.ninja</code> 匯率將各式通貨折算為混沌石或神聖石等值，並支援依換算價排序（僅國際服）。</td></tr>
+            <tr><td>價格換算與排序</td><td>將各式通貨折算為等值價格並支援依換算價排序：國際服採用 <code>poe.ninja</code> 匯率，台服採用官方通貨交易所匯率（騰訊服暫不支援）。PoE 2 依金額自動以崇高石、混沌石或神聖石三層顯示，看板與二次篩選的價格區間也可選擇幣別。</td></tr>
             <tr><td>自訂結果詞綴高亮</td><td>自動標示符合篩選條件的詞綴，並可在設定選擇 4 種樣式（發光框線、簡約框線、左側色條、純底色）與 5 種強調色。</td></tr>
             <tr><td>常駐階級與數值範圍</td><td>可選擇常駐展開每條詞綴的前後綴階級與完整骰值區間（如 <code>P5 [55–69]</code>），不必按住 <kbd>Alt</kbd>。</td></tr>
             <tr><td>懸停對齊與詞綴快篩</td><td>滑鼠移到詞綴時顯示橫向對齊高亮指引，右側出現「<code>+和</code>／<code>-不</code>」按鈕快速帶入篩選（不自動重搜）。</td></tr>
             <tr><td>左上角捷徑列</td><td>滑過結果卡片左側顯示釘選、<code>相似</code>（找相似）、<code>PoB</code>（複製英文物品文字，台／騰訊服自動轉英文）與 <code>DB</code>（開啟 PoEDB）。</td></tr>
-            <tr><td>符文覆寫試算（PoE 2）</td><td>試算符文覆寫後的 DPS／防禦數值，並支援依試算結果排序。</td></tr>
+            <tr><td>符文覆寫試算（PoE 2）</td><td>試算符文覆寫後的 DPS／防禦數值（含高階元素符文），工具列可依試算結果排序並記住上次選的符文，排序中會顯示提示列。</td></tr>
+            <tr><td>數值欄位防誤觸</td><td>可在「系統設定 → 搜尋表單與快捷鍵」開啟「滾輪不改變數值欄位」，避免捲動頁面時誤改詞綴最小／最大值（Firefox 預設即如此）。</td></tr>
           </tbody>
         </table>
       </div>
@@ -392,14 +452,14 @@
     </section>
 
     <section id="result-board">
-      <span class="meta-code sec-num">09 · 搜尋結果看板</span>
+      <span class="meta-code sec-num">11 · 搜尋結果看板</span>
       <h2>搜尋結果看板</h2>
-      <p>將目前搜尋已取得的結果集中到側邊欄整理（從側邊欄分頁或官方結果數旁的「看板」按鈕開啟），預設不更動官方列表，也可手動開啟同步過濾直接篩選官方結果列。</p>
+      <p>將目前搜尋已取得的結果集中到側邊欄整理（從側邊欄分頁或官方結果數旁的「看板」按鈕開啟），預設不更動官方列表，也可手動開啟同步過濾直接篩選官方結果列。官方結果標題列另外內嵌兩個快篩按鈕：「二次篩選」（獨立詞綴、關鍵字、價格、狀態）與「賣家數量」（只看同一賣家至少持有 N 件可直購的結果），結果欄太窄時會自動摺疊成圖示。</p>
       <ol class="steps">
         <li><strong>物品清單與獨立詞綴篩選</strong>：依關鍵字、價格區間、隱藏已售出與只看可直購篩選排序；展開「必含獨立詞綴篩選」可依單詞／複合詞綴與階級區間（<code>T1</code>、<code>T1–T2</code>、<code>T1–T3</code>）精準過濾，並一鍵同步過濾左側官方列表。</li>
-        <li><strong>賣家清單與倉庫分組</strong>：依可直購件數與總價排序，找出同一間藏身處可一次買齊多件的賣家，自動依倉庫分頁分組。</li>
+        <li><strong>賣家清單與倉庫分組</strong>：依可直購件數與總價排序，找出同一間藏身處可一次買齊多件的賣家（可用「至少可直購」調整最少件數），自動依倉庫分頁分組；各分頁的「前往分頁」會前往藏身處並自動複製該分頁的倉庫搜尋字串。</li>
         <li><strong>一鍵複製倉庫搜尋字串</strong>：勾選該賣家倉庫內要購買的物品後，一鍵複製 <code>regex</code> 貼進對方倉庫搜尋框，立刻高亮全部目標。</li>
-        <li><strong>批次載入與過期重整</strong>：可記憶每次載入筆數（下 10／20／30／50 筆）或一次「載入全部」（上限 100 筆）；前往藏身處連結過期時會自動重新整理再前往。</li>
+        <li><strong>批次載入與過期重整</strong>：可記憶每次載入筆數（下 10／20／30／50 筆）或一次「載入全部」（上限 100 筆），官方快篩選單與同步過濾提示列也能直接載入更多；前往藏身處連結過期時會自動重新整理再前往。</li>
       </ol>
       <div class="shot-pair is-portrait">
         <figure class="shot">
@@ -419,7 +479,7 @@
     </section>
 
     <section id="pinned">
-      <span class="meta-code sec-num">10 · 釘選物品</span>
+      <span class="meta-code sec-num">12 · 釘選物品</span>
       <h2>釘選物品</h2>
       <div class="split-doc">
         <div>
@@ -439,8 +499,52 @@
       </div>
     </section>
 
+    <section id="market-analytics">
+      <span class="meta-code sec-num">13 · 市集統計</span>
+      <h2>市集統計</h2>
+      <p>官方「交易紀錄」頁只保留最近約 100 筆售出，再舊的會消失，也沒有統計與匯率換算。市集統計會把你自己的售出紀錄封存在瀏覽器本機，在獨立的擴充功能頁面長期檢視營收、成交價與詞綴數值；沒有開官方分頁或官網維護時也能看。</p>
+
+      <h3>擷取與同步</h3>
+      <ol class="steps">
+        <li><strong>打開交易紀錄頁就會擷取</strong>：瀏覽官方 <code>/trade/history</code>（PoE 2 為 <code>/trade2/history</code>）時自動封存，頁面上方的同步列會顯示已封存筆數與「開啟市集統計」。</li>
+        <li><strong>背景自動同步</strong>：只要有已登入的官方交易分頁開著，PoeXD 會透過該分頁每 30 分鐘同步一次目前聯盟；間隔可在市集統計右上角齒輪的「同步與資料」調整或關閉自動同步。</li>
+        <li><strong>保留查詢額度給你</strong>：官方交易紀錄的查詢額度很嚴（每個帳號每分鐘 5 次、每 10 分鐘 10 次、每 3 小時 15 次），且與你自己打開交易紀錄頁共用。3 小時額度剩 5 次時自動同步會暫停；右上角「立即同步」只要每條限制都還有次數就能按，標題列會顯示目前剩餘額度。</li>
+        <li><strong>入口</strong>：側邊欄導覽列的「市集統計」按鈕、瀏覽器工具列的 PoeXD 彈窗，或交易紀錄頁的同步列。</li>
+      </ol>
+
+      <h3>營收與售出紀錄</h3>
+      <ul>
+        <li>依遊戲版本與伺服器、聯盟（同聯盟的多個帳號可合併檢視）與時間範圍（7／30／90 天、全部或自訂）顯示總營收、成交筆數、中位數、平均與最高單筆，並以日或週繪製營收圖；總營收下方會列出實際收到的各種通貨數量。</li>
+        <li>只用<strong>售出當時的匯率</strong>換算：台服自動回填官方通貨交易所的每日匯率；國際服在售出 24 小時內擷取的紀錄會鎖定當時的 <code>poe.ninja</code> 匯率，更早的紀錄需在「同步與資料 → 國際服歷史匯率」授權後才會回填。沒有當時匯率的紀錄只顯示實收通貨，不會拿今天的匯率估算。</li>
+        <li>售出紀錄表可搜尋物品、底材或詞綴，依通貨篩選並匯出 CSV；滑過物品顯示官方樣式的物品卡，點擊可固定物品卡。右側營收排行可切換全部、傳奇與底材。</li>
+      </ul>
+      <figure class="shot">
+        <button type="button" class="shot-btn" data-lightbox-src="../assets/poexd/market-analytics-overview.webp" data-lightbox-alt="市集統計售出紀錄頁：上方為總營收、成交筆數、中位數、平均與最高單筆，中間為每日營收長條圖，下方左側為售出紀錄表，右側為營收排行" data-lightbox-caption="市集統計：營收摘要、每日營收圖、售出紀錄表與營收排行">
+          <img src="../assets/poexd/market-analytics-overview.webp" width="1322" height="1088" loading="lazy" alt="市集統計售出紀錄頁：上方為總營收、成交筆數、中位數、平均與最高單筆，中間為每日營收長條圖，下方左側為售出紀錄表，右側為營收排行">
+        </button>
+        <figcaption><span>市集統計：營收摘要、營收圖、售出紀錄與營收排行</span><span class="shot-zoom-hint">點擊放大</span></figcaption>
+      </figure>
+
+      <h3>單一物品詳細檢視</h3>
+      <ul>
+        <li>點營收排行中的傳奇或底材，就會換成這件物品的詳細檢視：售價走勢（依所選詞綴的數值上色）、詞綴數值與售價的散佈圖，以及每一筆售出的詞綴數值表。</li>
+        <li>右側「數值篩選」以實際詞綴數值的上下限過濾，統計會跟著重算。稀有裝備依數值推估詞綴 T 階並提供各階的快速範圍；傳奇裝備顯示擲值百分比（0% 為最低、100% 為最高），汙染後出現的瓦爾詞綴會另外標示。</li>
+        <li>帳本裡只有你自己的成交（沒有上架時間、買家或其他賣家的價格），所以詳細檢視只呈現實際售出，不推估行情或溢價。</li>
+      </ul>
+      <figure class="shot">
+        <button type="button" class="shot-btn" data-lightbox-src="../assets/poexd/market-analytics-detail.webp" data-lightbox-alt="傳奇護身符的單一物品詳細檢視：上方為售價走勢散佈圖，中間為命中值與售價的散佈圖，右側為各詞綴的數值篩選，下方為每筆售出的詞綴數值與擲值百分比" data-lightbox-caption="單一物品詳細檢視：售價走勢、詞綴數值與售價、數值篩選與逐筆詞綴擲值">
+          <img src="../assets/poexd/market-analytics-detail.webp" width="1322" height="1088" loading="lazy" alt="傳奇護身符的單一物品詳細檢視：上方為售價走勢散佈圖，中間為命中值與售價的散佈圖，右側為各詞綴的數值篩選，下方為每筆售出的詞綴數值與擲值百分比">
+        </button>
+        <figcaption><span>單一物品詳細檢視：依詞綴數值比對自己的成交價</span><span class="shot-zoom-hint">點擊放大</span></figcaption>
+      </figure>
+
+      <h3>資料管理</h3>
+      <p>「同步與資料」的「已存資料」依聯盟與帳號列出筆數與容量（MB），可逐帳號或整個聯盟刪除。市集統計有自己的備份檔，與一般設定備份分開；在「系統設定 → 側邊欄模組」關閉市集統計後會停止擷取與同步，已封存的紀錄會保留。</p>
+      <div class="note"><p>售出紀錄只存在你的瀏覽器本機，不會上傳。同步只使用你自己的登入狀態，經已開啟的官方交易分頁讀取你的交易紀錄。</p></div>
+    </section>
+
     <section id="pob">
-      <span class="meta-code sec-num">11 · PoB 購物清單</span>
+      <span class="meta-code sec-num">14 · PoB 購物清單</span>
       <h2>PoB 購物清單</h2>
       <ol class="steps">
         <li>打開「PoB 購物清單」，貼上 <span class="nowrap">Path of Building</span> 匯出代碼，或 <code>poe.ninja</code>、<code>pobb.in</code>、<code>pastebin</code> 分享網址，匯入時可自訂名稱（預設自動以主技能與昇華命名）。</li>
@@ -466,10 +570,10 @@
     </section>
 
     <section id="bookmarks">
-      <span class="meta-code sec-num">12 · 書籤與歷史紀錄</span>
+      <span class="meta-code sec-num">15 · 書籤與歷史紀錄</span>
       <h2>書籤與歷史紀錄</h2>
       <ul>
-        <li><strong>樹狀書籤資料夾</strong>：支援多層資料夾收納、自訂遊戲圖示與顏色、拖曳排序與自訂封面；書籤會自動套用目前的伺服器與聯盟，換賽季無需重建，且支援與 TFT Trade Extension 雙向匯入匯出（附差異預覽）。</li>
+        <li><strong>樹狀書籤資料夾</strong>：支援多層資料夾收納、自訂遊戲圖示與顏色、拖曳排序與自訂封面；書籤會自動套用目前的伺服器與聯盟，換賽季無需重建。匯入時除了 PoeXD 分享碼與備份檔，也能自動辨識瀏覽器書籤 HTML、TFT Trade Extension 等工具匯出的 JSON 或網址清單，並在差異預覽中顯示資料夾的圖示與顏色。</li>
         <li><strong>新版搜尋歷史</strong>：每次送出的搜尋都會依日期（今天／昨天）自動分組記錄，顯示物品縮圖、篩選條件摘要與已加書籤標記，方便快速回溯或一鍵轉存書籤。</li>
       </ul>
       <div class="note"><p>書籤資料夾同時也是「線上搜尋主控台」的分組單位；依拓荒、畢業裝或策略分類建好資料夾後，就能直接批次啟停整組即時搜尋。</p></div>
@@ -491,7 +595,7 @@
     </section>
 
     <section id="translation">
-      <span class="meta-code sec-num">13 · 市集漢化與雙語顯示</span>
+      <span class="meta-code sec-num">16 · 市集漢化與雙語顯示</span>
       <h2>市集漢化與雙語顯示</h2>
       <p>將國際服英文交易網站的介面、篩選下拉選單、提示訊息與搜尋結果轉換為中文。只改變畫面呈現，不會更動實際送出的查詢參數。</p>
       <ol class="steps">
@@ -508,13 +612,13 @@
     </section>
 
     <section id="settings">
-      <span class="meta-code sec-num">14 · 設定、外觀主題與遊戲資料更新</span>
+      <span class="meta-code sec-num">17 · 設定、外觀主題與遊戲資料更新</span>
       <h2>設定、外觀主題與遊戲資料更新</h2>
       <ul>
         <li><strong>遊戲資料即時更新（Data Update）</strong>：於「語言與市集漢化」區塊顯示 PoE 1／PoE 2 目前使用的資料來源與版本號，在遊戲改版後自動取得最新詞綴與 T 階資料（支援「立即檢查」與隨時關閉改回內建資料），免等擴充商店審核。</li>
         <li><strong>12 款官方市集風格主題與 4 色自訂</strong>：所有主題統一採用與官方交易網站協調的直角設計，內建 8 款深色與 4 款淺色主題（預設為暖炭金「預設 / Ledger」）；展開「自訂配色」調整背景、文字、主色、危險色 4 個核心色即可自動推算整套色階，並支援複製／匯入 JSON 分享配色。</li>
-        <li><strong>版面縮放、緊湊模式與模組開關</strong>：拖曳側邊欄內緣可調整寬度，並支援左右側切換、介面縮放比例、使用緊湊介面，以及「側邊欄模組」個別開關與設定備份還原。</li>
-        <li><strong>模糊搜尋與快捷鍵</strong>：支援自動補 <code>~</code> 模糊搜尋、自訂聚焦／清除快捷鍵（<kbd>Backspace</kbd> 清除、<kbd>Esc</kbd> 取消）與分頁標題自動顯示搜尋道具名稱。</li>
+        <li><strong>版面縮放、緊湊模式與模組開關</strong>：拖曳側邊欄內緣可調整寬度，並支援左右側切換、介面縮放比例、使用緊湊介面，以及「側邊欄模組」個別開關與設定備份還原；關閉搜尋歷史或市集統計模組時，背景記錄與同步也會一併停止。</li>
+        <li><strong>智慧搜尋與快捷鍵</strong>：「搜尋表單與快捷鍵」可開關<a href="#smart-search">智慧搜尋</a>、「滾輪不改變數值欄位」、自訂聚焦／清除快捷鍵（<kbd>Backspace</kbd> 清除、<kbd>Esc</kbd> 取消）與分頁標題自動顯示搜尋道具名稱；<a href="#filter-shortcuts">快捷篩選</a>列也有自己的設定區塊。</li>
       </ul>
       <div class="shot-pair is-portrait">
         <figure class="shot">
@@ -533,16 +637,16 @@
     </section>
 
     <section id="faq">
-      <span class="meta-code sec-num">15 · 常見問題與社群</span>
+      <span class="meta-code sec-num">18 · 常見問題與社群</span>
       <h2>常見問題與社群</h2>
       <div class="faq-list">
         <details class="faq">
           <summary>我的個人資料會被上傳嗎？</summary>
-          <div><p>不會。書籤、詞綴群組、釘選物品、PoB 清單與設定全都保存在你的瀏覽器本機，沒有帳號系統或任何追蹤腳本。僅「遊戲資料更新」預設會向 Cloudflare Workers 與 GitHub Pages 下載公開遊戲詞綴檔，若不需要可在設定隨時關閉。詳見 <a href="https://github.com/yehshune/PoeXD-Extension/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">隱私權政策 ↗</a>。</p></div>
+          <div><p>不會。書籤、詞綴群組、釘選物品、PoB 清單、市集統計的售出紀錄與設定全都保存在你的瀏覽器本機，沒有帳號系統或任何追蹤腳本。市集統計只用你自己的登入狀態，經已開啟的官方交易分頁讀取你的交易紀錄。僅「遊戲資料更新」預設會向 Cloudflare Workers 與 GitHub Pages 下載公開遊戲詞綴檔，若不需要可在設定隨時關閉。詳見 <a href="https://github.com/yehshune/PoeXD-Extension/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">隱私權政策 ↗</a>。</p></div>
         </details>
         <details class="faq">
           <summary>為什麼價格換算沒有出現？</summary>
-          <div><p>價格資料來自 <code>poe.ninja</code>，只提供國際服；台服與騰訊服目前不支援價格換算。</p></div>
+          <div><p>國際服的匯率來自 <code>poe.ninja</code>，台服的匯率來自官方通貨交易所；騰訊服目前沒有可用的匯率來源，因此不支援價格換算。</p></div>
         </details>
         <details class="faq">
           <summary>為什麼找不到舊版的圓角設定或卡片色？</summary>
