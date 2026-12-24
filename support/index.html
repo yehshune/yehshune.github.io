@@ -33,12 +33,12 @@
         <path d="M9.5 8.5L16 17L22.5 8.5M16 17V24.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
       </svg>
       <span>yehshune</span><span class="sub">/ shu</span>
-    </a>
+   </a>
     <ul>
       <li><a class="link" id="nav-works" href="../#works">作品</a></li>
       <li><a class="link" id="nav-guide" href="../poexd/">PoeXD 教學</a></li>
       <li><a class="link" id="nav-support" href="./" aria-current="page">贊助</a></li>
-      <li class="hide-xs"><a class="link" href="https://github.com/yehshune" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+      <li class="hide-xs"><a class="link" href="https://github.com/yehshune" target="_blank" rel="noopener noreferrer">GitHub</a></li>
     </ul>
     <div class="nav-lang-group" role="group" aria-label="語言切換" data-lang-strip>
       <button type="button" class="nav-lang-btn" data-tab="zh" data-lang="zh" aria-pressed="true">繁</button>
@@ -54,25 +54,21 @@
 
 <main class="support-main">
   <div class="wrap">
-    <p class="crumb"><a href="../" id="crumb-home">首頁</a> / <span id="crumb-cur">贊助支持</span></p>
-
     <div class="support-grid">
       <section class="support-info">
-        <span class="meta-code" id="kicker">開源維護支持</span>
-        <h1 id="title">支持開發</h1>
-        <p class="lead" id="desc">我的專案（例如 PoeXD Extension）都免費且開源。如果它們幫你省下在《流亡黯道》市集查詞與切換分頁的時間，歡迎透過頁內贊助管道支持後續維護。</p>
+        <h1 id="title">讓 PoeXD 跟上每次改版</h1>
+        <p class="lead" id="desc">PoeXD 免費而且開源。如果它幫你省下查詞綴和切換分頁的時間，可以在這裡支持後續維護。</p>
 
         <ul class="support-points" id="points"></ul>
 
         <div class="actions">
-          <a class="btn" id="btn-star" href="https://github.com/yehshune/PoeXD-Extension" target="_blank" rel="noopener noreferrer">到 GitHub 點顆星 ↗</a>
-          <a class="text-link" id="btn-discord" href="https://discord.gg/pSVjxmnBP7" target="_blank" rel="noopener noreferrer">Discord 社群 ↗</a>
-          <a class="text-link" id="btn-issue" href="https://github.com/yehshune/PoeXD-Extension/issues" target="_blank" rel="noopener noreferrer">回報問題或建議 ↗</a>
+          <a class="btn" id="btn-star" href="https://github.com/yehshune/PoeXD-Extension" target="_blank" rel="noopener noreferrer">到 GitHub 點顆星</a>
+          <a class="text-link" id="btn-discord" href="https://discord.gg/pSVjxmnBP7" target="_blank" rel="noopener noreferrer">Discord 社群</a>
+          <a class="text-link" id="btn-issue" href="https://github.com/yehshune/PoeXD-Extension/issues" target="_blank" rel="noopener noreferrer">回報問題或建議</a>
         </div>
       </section>
 
-      <section class="support-console ledger-frame" aria-labelledby="console-heading">
-        <span class="meta-code" id="console-kicker">贊助管道</span>
+      <section class="support-console" aria-labelledby="console-heading">
         <h2 id="console-heading">選擇贊助方式</h2>
         <ul class="channels" id="channels"></ul>
         <p class="qr-hint" id="qr-hint">或使用 App 掃描 QR Code（點擊圖片可放大，手機可長按儲存後從相簿掃描）</p>
@@ -84,7 +80,7 @@
 
 <footer class="site">
   <div class="wrap">
-    <span>© yehshune · <a href="https://github.com/yehshune" target="_blank" rel="noopener noreferrer">github.com/yehshune ↗</a></span>
+    <span>© yehshune · <a href="https://github.com/yehshune" target="_blank" rel="noopener noreferrer">github.com/yehshune</a></span>
     <span id="footer-note">本站開源專案均為非官方社群作品，與 Grinding Gear Games 無隸屬或背書關係。</span>
   </div>
 </footer>
@@ -115,22 +111,18 @@
       docTitle: '支持開發 · shu (yehshune)',
       navLabel: '主要導覽',
       nav: { works: '作品', guide: 'PoeXD 教學', support: '贊助' },
-      crumbHome: '首頁',
-      crumbCur: '贊助支持',
-      kicker: '開源維護支持',
-      title: '支持開發',
-      desc: '我的專案（例如 PoeXD Extension）都免費且開源。如果它們幫你省下在《流亡黯道》市集查詞與切換分頁的時間，歡迎透過頁內贊助管道支持後續維護。',
+      title: '讓 PoeXD 跟上每次改版',
+      desc: 'PoeXD 免費而且開源。如果它幫你省下查詞綴和切換分頁的時間，可以在這裡支持後續維護。',
       points: [
-        { code: '01 · MIT 授權', title: '永久免費與開源', desc: '不會將核心功能鎖進付費牆，原始碼全數公開於 GitHub 供自由檢查與使用。' },
-        { code: '02 · 本機優先', title: '零廣告、零追蹤', desc: '擴充套件不植入廣告、不設用戶帳號後端，所有書籤、PoB 與設定都保存在本機瀏覽器。' },
-        { code: '03 · 持續維護', title: '賽季詞綴與相容性更新', desc: '你的支持將直接用來維持 PoE 1／PoE 2 改版後的詞綴資料校對、資料更新端點與長期除錯時間。' }
+        { title: '免費與開源', desc: '不會把核心功能鎖進付費牆，原始碼都公開在 GitHub。' },
+        { title: '沒有廣告和追蹤', desc: '不用註冊帳號，書籤、PoB 與設定都存在你的瀏覽器。' },
+        { title: '贊助用在哪裡', desc: 'PoE 1／PoE 2 改版後的詞綴校對、資料更新和長期除錯。' }
       ],
-      starBtn: '到 GitHub 點顆星 ↗',
-      discordBtn: 'Discord 社群 ↗',
-      issueBtn: '回報問題或建議 ↗',
-      consoleKicker: '贊助管道',
+      starBtn: '到 GitHub 點顆星',
+      discordBtn: 'Discord 社群',
+      issueBtn: '回報問題或建議',
       consoleHeading: '選擇贊助方式',
-      cta: (name) => `前往 ${name} 贊助 ↗`,
+      cta: (name) => `前往 ${name} 贊助`,
       qrHint: '或使用 App 掃描 QR Code（點擊圖片可放大，手機可長按儲存後從相簿掃描）',
       qrTap: '點擊放大掃碼',
       qrAlt: (name) => `${name}收款 QR Code`,
@@ -145,22 +137,18 @@
       docTitle: '支持开发 · shu (yehshune)',
       navLabel: '主导航',
       nav: { works: '作品', guide: 'PoeXD 教程', support: '赞助' },
-      crumbHome: '首页',
-      crumbCur: '赞助支持',
-      kicker: '开源维护支持',
-      title: '支持开发',
-      desc: '我的项目（例如 PoeXD Extension）都免费且开源。如果它们帮你省下在《流放之路》网页市集查词缀和切换标签页的时间，欢迎通过本页赞助渠道支持后续维护。',
+      title: '让 PoeXD 跟上每次版本更新',
+      desc: 'PoeXD 免费而且开源。如果它帮你省下查词缀和切换标签页的时间，可以在这里支持后续维护。',
       points: [
-        { code: '01 · MIT 协议', title: '永久免费与开源', desc: '不会将核心功能锁进付费墙，源码全部公开在 GitHub 供自由审查与使用。' },
-        { code: '02 · 本地优先', title: '零广告、零追踪', desc: '插件不植入广告、不设用户账号后端，所有书签、PoB 与设置都保存在你的浏览器本地。' },
-        { code: '03 · 持续维护', title: '赛季词缀与兼容性更新', desc: '你的支持将直接用于维持 PoE 1／PoE 2 赛季更新后的词缀库校对、数据更新维护与长期问题修复。' }
+        { title: '免费与开源', desc: '不会把核心功能锁进付费墙，源码都公开在 GitHub。' },
+        { title: '没有广告和追踪', desc: '不用注册账号，书签、PoB 与设置都保存在你的浏览器。' },
+        { title: '赞助用在哪里', desc: 'PoE 1／PoE 2 版本更新后的词缀校对、数据更新和长期问题修复。' }
       ],
-      starBtn: '去 GitHub 点颗星 ↗',
-      discordBtn: 'Discord 社区 ↗',
-      issueBtn: '反馈问题或建议 ↗',
-      consoleKicker: '赞助渠道',
+      starBtn: '去 GitHub 点颗星',
+      discordBtn: 'Discord 社区',
+      issueBtn: '反馈问题或建议',
       consoleHeading: '选择赞助方式',
-      cta: (name) => `前往 ${name} 赞助 ↗`,
+      cta: (name) => `前往 ${name} 赞助`,
       qrHint: '或使用 App 扫描二维码（点击图片可放大，手机可长按保存后从相册扫码）',
       qrTap: '点击放大扫码',
       qrAlt: (name) => `${name}收款二维码`,
@@ -175,22 +163,18 @@
       docTitle: 'Support Development · shu (yehshune)',
       navLabel: 'Primary navigation',
       nav: { works: 'Works', guide: 'Guide', support: 'Support' },
-      crumbHome: 'Home',
-      crumbCur: 'Support',
-      kicker: 'Open-source support',
-      title: 'Support Development',
-      desc: 'My projects, such as PoeXD Extension, are free and open source. If they save you time on the Path of Exile trade site, you can support ongoing maintenance via the channels on this page.',
+      title: 'Help PoeXD keep up with every patch',
+      desc: 'PoeXD is free and open source. If it saves you time on the Path of Exile trade site, you can support its upkeep here.',
       points: [
-        { code: '01 · MIT license', title: 'Always Free & Open Source', desc: 'Core features remain free under MIT; the full source code is public on GitHub for review.' },
-        { code: '02 · Local-first', title: 'Zero Ads, No Tracking', desc: 'No ads, no analytics, and no remote account servers. All bookmarks, PoB lists, and settings stay in your browser.' },
-        { code: '03 · Ongoing updates', title: 'League & Trade Compatibility', desc: 'Sponsorship directly supports time spent updating affix data, live data updates, and compatibility across PoE 1 & PoE 2 patches.' }
+        { title: 'Free and open source', desc: 'Core features stay out of paywalls, and the full source is on GitHub.' },
+        { title: 'No ads or tracking', desc: 'No account needed. Bookmarks, PoB lists, and settings stay in your browser.' },
+        { title: 'Where support goes', desc: 'Checking affixes after each PoE 1 and PoE 2 patch, updating game data, and fixing bugs.' }
       ],
-      starBtn: 'Star on GitHub ↗',
-      discordBtn: 'Discord ↗',
-      issueBtn: 'Report an Issue ↗',
-      consoleKicker: 'Sponsor channels',
+      starBtn: 'Star on GitHub',
+      discordBtn: 'Discord',
+      issueBtn: 'Report an Issue',
       consoleHeading: 'Choose a channel',
-      cta: (name) => `Support on ${name} ↗`,
+      cta: (name) => `Support on ${name}`,
       qrHint: 'Or scan a QR code on this page (click to enlarge, or save the image on mobile to scan from your photos)',
       qrTap: 'Click to enlarge',
       qrAlt: (name) => `${name} QR code`,
@@ -215,31 +199,22 @@
     document.getElementById('nav-guide').href = t.guideHref;
     document.getElementById('nav-guide').textContent = t.nav.guide;
     document.getElementById('nav-support').textContent = t.nav.support;
-    document.getElementById('crumb-home').href = t.homeHref;
-    document.getElementById('crumb-home').textContent = t.crumbHome;
-    document.getElementById('crumb-cur').textContent = t.crumbCur;
-    document.getElementById('kicker').textContent = t.kicker;
     document.getElementById('title').textContent = t.title;
     document.getElementById('desc').textContent = t.desc;
     document.getElementById('btn-star').textContent = t.starBtn;
     document.getElementById('btn-discord').textContent = t.discordBtn;
     document.getElementById('btn-issue').textContent = t.issueBtn;
-    document.getElementById('console-kicker').textContent = t.consoleKicker;
     document.getElementById('console-heading').textContent = t.consoleHeading;
     document.getElementById('qr-hint').textContent = t.qrHint;
     document.getElementById('footer-note').textContent = t.footer;
 
     document.getElementById('points').replaceChildren(...t.points.map((p) => {
       const li = document.createElement('li');
-      const code = document.createElement('span');
-      code.className = 'meta-code';
-      code.textContent = p.code;
       const strong = document.createElement('strong');
       strong.textContent = p.title;
       const span = document.createElement('span');
-      span.className = 'desc';
       span.textContent = p.desc;
-      li.append(code, strong, span);
+      li.append(strong, span);
       return li;
     }));
 

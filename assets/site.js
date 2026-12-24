@@ -1,4 +1,4 @@
-// yehshune.github.io 共用腳本：分段頁籤、實機工作台、截圖標註導覽、同框多圖切換、文件目錄與燈箱
+// yehshune.github.io 共用腳本：頁籤、首頁功能檢視、截圖標示、教學目錄與燈箱
 (() => {
   const prefersReduced = () =>
     window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -21,9 +21,10 @@
     buttons.forEach((btn, idx) => {
       btn.addEventListener('click', () => select(btn));
       btn.addEventListener('keydown', (e) => {
-        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        const forward = e.key === 'ArrowRight' || e.key === 'ArrowDown';
+        if (!forward && e.key !== 'ArrowLeft' && e.key !== 'ArrowUp') return;
         e.preventDefault();
-        const nextIdx = e.key === 'ArrowRight'
+        const nextIdx = forward
           ? (idx + 1) % buttons.length
           : (idx - 1 + buttons.length) % buttons.length;
         buttons[nextIdx].focus();
@@ -63,93 +64,52 @@
     loader.src = src;
   }
 
-  /* 2. 首頁實機功能檢視台 */
-  function initWorkbench() {
-    const root = document.querySelector('[data-workbench]');
+  /* 2. 首頁功能檢視：選一條詞綴行，換截圖與說明 */
+  function initBench() {
+    const root = document.querySelector('[data-bench]');
     if (!root) return;
-    const strip = root.querySelector('.tab-strip');
-    const img = root.querySelector('[data-wb-img]');
-    const shotBtn = root.querySelector('[data-wb-shot-btn]');
-    const kicker = root.querySelector('[data-wb-kicker]');
-    const title = root.querySelector('[data-wb-title]');
-    const desc = root.querySelector('[data-wb-desc]');
-    const meta = root.querySelector('[data-wb-meta]');
-    const status = root.querySelector('[data-wb-status]');
-    const link = root.querySelector('[data-wb-link]');
-    if (!strip || !img) return;
-
-    const applyTab = (btn, immediate) => {
-      const src = btn.dataset.src;
-      const alt = btn.dataset.alt || '';
-      const badge = btn.dataset.status || '';
-      const kText = btn.dataset.kicker || '';
-      const tText = btn.dataset.title || '';
-      const dText = btn.dataset.desc || '';
-      const mList = (btn.dataset.meta || '').split('|').filter(Boolean);
-      const href = btn.dataset.href || 'poexd/';
-
-      if (status && badge) status.textContent = badge;
-      if (kicker) kicker.textContent = kText;
-      if (title) title.textContent = tText;
-      if (desc) desc.textContent = dText;
-      if (link) link.href = href;
-      if (shotBtn && src) {
-        shotBtn.dataset.lightboxSrc = src;
-        shotBtn.dataset.lightboxAlt = alt;
-        shotBtn.dataset.lightboxCaption = `${kText} — ${tText}`;
-      }
-      if (meta) {
-        meta.replaceChildren(...mList.map((item) => {
-          const li = document.createElement('li');
-          li.textContent = item;
-          return li;
-        }));
-      }
-      swapImage(img, src, alt, immediate);
-    };
+    const img = root.querySelector('.bench-shot img');
+    const shot = root.querySelector('.bench-shot');
+    const desc = root.querySelector('[data-bench-desc]');
+    const link = root.querySelector('[data-bench-link]');
+    const strip = root.querySelector('[role="tablist"]');
 
     let initialized = false;
     initTabStrip(strip, (btn) => {
-      applyTab(btn, !initialized);
+      const { src, alt, desc: text, href } = btn.dataset;
+      desc.textContent = text;
+      link.href = href;
+      shot.dataset.lightboxSrc = src;
+      shot.dataset.lightboxAlt = alt;
+      shot.dataset.lightboxCaption = btn.querySelector('strong').textContent;
+      swapImage(img, src, alt, !initialized);
       initialized = true;
     });
   }
 
-  /* 3. 教學頁側邊目錄高亮與閱讀進度條 */
+  /* 3. 教學頁目錄：標出目前章節；窄視窗時收成一列 */
   function initGuideToc() {
-    const tocLinks = [...document.querySelectorAll('.toc a[href^="#"]')];
-    const progressBar = document.getElementById('toc-progress-bar');
-    const docEl = document.querySelector('.doc');
-    if (!tocLinks.length) return;
+    const toc = document.querySelector('.toc');
+    if (!toc) return;
+    const links = [...toc.querySelectorAll('a[href^="#"]')];
+    const byId = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
 
-    const byId = new Map(tocLinks.map((a) => [a.getAttribute('href').slice(1), a]));
+    const narrow = window.matchMedia('(max-width: 1060px)');
+    const syncOpen = () => { toc.open = !narrow.matches; };
+    syncOpen();
+    narrow.addEventListener('change', syncOpen);
+    links.forEach((a) => a.addEventListener('click', () => { if (narrow.matches) toc.open = false; }));
 
-    if ('IntersectionObserver' in window) {
-      const tocObserver = new IntersectionObserver((entries) => {
-        for (const entry of entries) {
-          if (!entry.isIntersecting) continue;
-          tocLinks.forEach((a) => a.classList.remove('active'));
-          byId.get(entry.target.id)?.classList.add('active');
-        }
-      }, { rootMargin: '-80px 0px -68% 0px' });
-
-      byId.forEach((_, id) => {
-        const section = document.getElementById(id);
-        if (section) tocObserver.observe(section);
-      });
-    }
-
-    if (progressBar && docEl) {
-      const updateProgress = () => {
-        const rect = docEl.getBoundingClientRect();
-        const total = Math.max(1, docEl.offsetHeight - window.innerHeight * 0.6);
-        const passed = Math.min(total, Math.max(0, -rect.top + 120));
-        progressBar.style.transform = `scaleX(${(passed / total).toFixed(4)})`;
-      };
-      updateProgress();
-      window.addEventListener('scroll', updateProgress, { passive: true });
-      window.addEventListener('resize', updateProgress, { passive: true });
-    }
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        links.forEach((a) => a.classList.toggle('active', a === byId.get(entry.target.id)));
+      }
+    }, { rootMargin: '-96px 0px -68% 0px' });
+    byId.forEach((_, id) => {
+      const section = document.getElementById(id);
+      if (section) observer.observe(section);
+    });
   }
 
   /* 4. 教學頁安裝分頁切換 */
@@ -168,85 +128,29 @@
     });
   }
 
-  /* 5. 實機截圖熱點框選導覽 ([data-tour]) */
+  /* 5. 截圖標示：選一條詞綴行，圖上框出對應位置；再按一次取消 */
   function initShotTours() {
     document.querySelectorAll('[data-tour]').forEach((root) => {
-      const overlay = root.querySelector('.tour-overlay');
       const box = root.querySelector('.tour-box');
-      const items = [...root.querySelectorAll('.tour-item')];
-      const resetBtn = root.querySelector('[data-tour-reset]');
-      if (!overlay || !box || !items.length) return;
+      const items = [...root.querySelectorAll('.mod[data-rect]')];
 
-      let activeIdx = -1;
-
-      const pins = items.map((item, idx) => {
-        const num = item.dataset.num || `0${idx + 1}`;
-        const [x, y, w, h] = (item.dataset.rect || '0,0,0,0').split(',').map(Number);
-        const pin = document.createElement('button');
-        pin.type = 'button';
-        pin.className = 'tour-pin';
-        pin.textContent = num;
-        pin.setAttribute('aria-pressed', 'false');
-        pin.setAttribute('aria-label', `${num} ${item.dataset.label || ''}`);
-        pin.style.left = `${x + w * 0.5}%`;
-        pin.style.top = `${Math.max(4, y)}%`;
-        pin.addEventListener('click', () => select(activeIdx === idx ? -1 : idx));
-        overlay.append(pin);
-        return { pin, rect: { x, y, w, h } };
-      });
-
-      const select = (idx) => {
-        activeIdx = idx;
-        items.forEach((item, i) => item.setAttribute('aria-pressed', String(i === idx)));
-        pins.forEach(({ pin }, i) => pin.setAttribute('aria-pressed', String(i === idx)));
-        if (resetBtn) resetBtn.hidden = idx < 0;
-
-        if (idx < 0) {
-          box.hidden = true;
-          return;
-        }
-        const { x, y, w, h } = pins[idx].rect;
-        box.style.left = `${x}%`;
-        box.style.top = `${y}%`;
-        box.style.width = `${w}%`;
-        box.style.height = `${h}%`;
-        box.hidden = false;
+      const select = (target) => {
+        items.forEach((item) => item.setAttribute('aria-pressed', String(item === target)));
+        box.hidden = !target;
+        if (!target) return;
+        const [x, y, w, h] = target.dataset.rect.split(',');
+        Object.assign(box.style, { left: `${x}%`, top: `${y}%`, width: `${w}%`, height: `${h}%` });
       };
 
-      items.forEach((item, idx) => {
-        item.addEventListener('click', () => select(activeIdx === idx ? -1 : idx));
-      });
-      resetBtn?.addEventListener('click', () => select(-1));
-    });
-  }
-
-  /* 6. 同框多圖切換器 ([data-view-switcher]) */
-  function initViewSwitchers() {
-    document.querySelectorAll('[data-view-switcher]').forEach((root) => {
-      const strip = root.querySelector('.tab-strip');
-      const img = root.querySelector('[data-vs-img]');
-      const shotBtn = root.querySelector('[data-vs-shot-btn]');
-      const cap = root.querySelector('[data-vs-cap]');
-      if (!strip || !img) return;
-
-      let initialized = false;
-      initTabStrip(strip, (btn) => {
-        const src = btn.dataset.src;
-        const alt = btn.dataset.alt || '';
-        const caption = btn.dataset.caption || '';
-        if (cap) cap.textContent = caption;
-        if (shotBtn && src) {
-          shotBtn.dataset.lightboxSrc = src;
-          shotBtn.dataset.lightboxAlt = alt;
-          shotBtn.dataset.lightboxCaption = caption;
-        }
-        swapImage(img, src, alt, !initialized);
-        initialized = true;
+      items.forEach((item) => {
+        item.addEventListener('click', () => {
+          select(item.getAttribute('aria-pressed') === 'true' ? null : item);
+        });
       });
     });
   }
 
-  /* 7. 共用燈箱（截圖與 QR Code 點擊放大） */
+  /* 6. 共用燈箱（截圖與 QR Code 點擊放大） */
   function initLightbox() {
     const lbText = () => (isZhHans()
       ? { native: '原尺寸 1:1', fit: '适应窗口', close: '关闭 (Esc)' }
@@ -344,11 +248,10 @@
   window.__yehshuneUI = { initTabStrip };
 
   document.addEventListener('DOMContentLoaded', () => {
-    initWorkbench();
+    initBench();
     initGuideToc();
     initInstallTabs();
     initShotTours();
-    initViewSwitchers();
     initLightbox();
   });
 })();
